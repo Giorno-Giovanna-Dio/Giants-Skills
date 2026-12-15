@@ -39,10 +39,10 @@ skills/
     references/sources.md
   charlie-munger/ ...
 evals/
-  elon-musk.md         # 3 problems + checklist
+  elon-musk.json       # 3 problems + checklist
   results/             # saved run outputs
 scripts/
-  run-evals.sh         # with vs without skill, counts checklist hits
+  run_evals.py         # with vs without skill, counts checklist hits
 README.md              # install steps + the lineup table
 ```
 

@@ -1,0 +1,17 @@
+{
+  "name": "giants",
+  "owner": {
+    "name": "Giorno-Giovanna-Dio",
+    "url": "https://github.com/Giorno-Giovanna-Dio"
+  },
+  "description": "Giants-Skills: famous thinkers' methods as an installable Claude Code plugin.",
+  "plugins": [
+    {
+      "name": "giants",
+      "source": "./",
+      "description": "Run a famous thinker's signature method on your problem (first principles, inversion and more), sourced from their own words.",
+      "category": "productivity",
+      "keywords": ["thinking", "mental-models", "first-principles"]
+    }
+  ]
+}
