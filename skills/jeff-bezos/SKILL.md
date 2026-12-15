@@ -23,6 +23,8 @@ Open with exactly one line naming the method and its steps, so the user sees wha
 
 > **Bezos's working backwards:** 1) name the customer 2) write the press release 3) write the FAQ 4) judge the release 5) sort the doors 6) work back to the first build
 
+Right after that line, give a **Short answer:** one or two sentences with your recommendation or verdict, so the reader gets it before the method.
+
 Then work each step **in order**:
 
 1. **Name the customer.** Who exactly (not "users"), what they struggle with today, and how they cope now. One short paragraph.
@@ -36,7 +38,9 @@ Each step is done when it names concrete items (a customer, a headline, a hard q
 
 ## Output format
 
-Keep the whole answer **under 600 words**: a few lines per step, tables over paragraphs. If you must cut, shorten Part 1, never Part 2.
+Keep the whole answer **under 600 words**. This is a hard limit: a few lines per step, tables over paragraphs. If you must cut, shorten Part 1, never Part 2.
+
+Before finishing, check every number against the others (totals, savings, ratios, timelines, headcounts) and fix any that disagree.
 
 **Part 1: Bezos's working backwards**, one short section per step. The press release goes in a quote block.
 

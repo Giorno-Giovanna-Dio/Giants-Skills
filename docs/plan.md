@@ -26,6 +26,9 @@ Decided on 2026-12-15 in a grilling session.
 | 14 | Quality judge | **Not in v1.** No blind with/without judge. "Not dumber" is handled by the answer shape in #12. |
 | 17 | Grader (added 2026-12-15) | `sonnet` grades each checklist item and gives a one-line reason, saved with the results. `haiku` made visible mistakes on paul-graham. |
 | 18 | Length (added 2026-12-15) | Every skill keeps answers under 600 words; cut Part 1 before Part 2. Results report average words per arm. |
+| 19 | Harder tests (added 2026-12-15) | 8 problems per giant (one a deliberate poor fit), 3 repeats per arm, 6 shared general items marked `general: true`. Results show mean and lowest-highest repeat. |
+| 20 | Rules check (added 2026-12-15) | `scripts/check_skills.py` enforces the skill rules; GitHub runs it on every PR. |
+| 21 | Field log (added 2026-12-15) | Real uses go in `docs/field-log.md`, reviewed weekly. |
 | 15 | Router | **Not in v1.** No `/giants:ask`. Revisit if the lineup grows. |
 | 16 | License | Keep **Apache-2.0**. |
 
@@ -45,6 +48,7 @@ evals/
   results/             # saved run outputs
 scripts/
   run_evals.py         # with vs without skill, counts checklist hits
+  check_skills.py      # rules check, run by .github/workflows/check.yml
 README.md              # install steps + the lineup table
 ```
 

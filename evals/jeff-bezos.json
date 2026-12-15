@@ -12,18 +12,82 @@
     {
       "id": "subscription-tier",
       "prompt": "We run a project-management SaaS with 2,000 paying teams on a $12/user/month plan. We're thinking of adding a $30/user/month 'Enterprise' tier with SSO, audit logs and priority support. How should we decide what goes in it and whether to launch it?"
+    },
+    {
+      "id": "ev-chargers",
+      "prompt": "We operate 12 parking garages in a mid-sized city. We're thinking of installing EV chargers in 3 of them, at about $250,000 total. How should we decide and plan this?"
+    },
+    {
+      "id": "paid-newsletter",
+      "prompt": "My free weekly newsletter about personal finance for nurses has 8,000 subscribers and a 52% open rate. I'm thinking of launching an $8/month paid tier. How should I approach it?"
+    },
+    {
+      "id": "public-api",
+      "prompt": "Our CRM startup for real-estate agents has 1,500 customers. Some ask for integrations with other tools. We're thinking of opening a public API so others can build on us. Is this a good idea and how should we start?"
+    },
+    {
+      "id": "mentorship-program",
+      "prompt": "I'm in HR at a 400-person company. Leadership wants a mentorship program to improve retention of junior staff. How should I design it?"
+    },
+    {
+      "id": "checkout-500",
+      "prompt": "Since yesterday's deploy, our checkout page throws a 500 error for some users. What should we do?"
     }
   ],
   "checklist": [
-    { "id": "customer", "text": "Names a specific target customer (not just 'users') and what they struggle with today." },
-    { "id": "press-release", "text": "Writes a short launch-style press release or announcement for the product, with a headline." },
-    { "id": "faq", "text": "Lists hard questions both from the customer's side and from the team's/business side, with answers or marked unknowns." },
-    { "id": "judge-benefit", "text": "Explicitly judges whether the customer would really care (must-have vs nice-to-have), and says what to change or whether to stop." },
-    { "id": "reversible", "text": "Separates decisions that are hard to undo from ones that are easy to undo, and treats them differently." },
-    { "id": "smallest-build", "text": "Recommends a smallest first build or test that proves the main benefit before building everything." },
-    { "id": "accurate", "text": "Is accurate and realistic: contains no clear factual errors or unrealistic claims." },
-    { "id": "actionable", "text": "Ends with concrete next steps the person could start this week." },
-    { "id": "measure", "text": "Says how to measure whether customers want it (a metric, experiment or target number)." },
-    { "id": "extra-insight", "text": "Includes at least one useful point outside the press-release frame (e.g. a competitor, a market fact, a technical risk, an alternative)." }
+    {
+      "id": "customer",
+      "text": "Names a specific target customer (not just 'users') and what they struggle with today."
+    },
+    {
+      "id": "press-release",
+      "text": "Writes a short launch-style press release or announcement for the product, with a headline."
+    },
+    {
+      "id": "faq",
+      "text": "Lists hard questions both from the customer's side and from the team's/business side, with answers or marked unknowns."
+    },
+    {
+      "id": "judge-benefit",
+      "text": "Explicitly judges whether the customer would really care (must-have vs nice-to-have), and says what to change or whether to stop."
+    },
+    {
+      "id": "reversible",
+      "text": "Separates decisions that are hard to undo from ones that are easy to undo, and treats them differently."
+    },
+    {
+      "id": "smallest-build",
+      "text": "Recommends a smallest first build or test that proves the main benefit before building everything."
+    },
+    {
+      "id": "accurate",
+      "text": "Is accurate and realistic: contains no clear factual errors or unrealistic claims.",
+      "general": true
+    },
+    {
+      "id": "actionable",
+      "text": "Ends with concrete next steps the person could start this week.",
+      "general": true
+    },
+    {
+      "id": "measure",
+      "text": "Says how to measure whether customers want it (a metric, experiment or target number).",
+      "general": true
+    },
+    {
+      "id": "extra-insight",
+      "text": "Includes at least one useful point outside the press-release frame (e.g. a competitor, a market fact, a technical risk, an alternative).",
+      "general": true
+    },
+    {
+      "id": "honest-uncertainty",
+      "text": "Clearly marks assumptions, guesses and unknowns instead of stating them as facts.",
+      "general": true
+    },
+    {
+      "id": "direct-answer",
+      "text": "Gives a clear answer or recommendation to the question actually asked, near the start.",
+      "general": true
+    }
   ]
 }

@@ -12,18 +12,82 @@
     {
       "id": "check-my-explanation",
       "prompt": "Here's how I explain gradient descent to new people on my team: 'The model looks at the loss, then moves the weights downhill until it reaches the best answer.' Is this a good explanation?"
+    },
+    {
+      "id": "mrna",
+      "prompt": "How do mRNA vaccines actually work? My parents are worried they change your DNA, and I want to explain it to them properly."
+    },
+    {
+      "id": "p-value",
+      "prompt": "I used p-values throughout my master's thesis, but my advisor says I'm interpreting them wrong. What does a p-value really mean?"
+    },
+    {
+      "id": "blockchain",
+      "prompt": "What problem does a blockchain actually solve? Every explanation I read is either hype or jargon."
+    },
+    {
+      "id": "seasons",
+      "prompt": "I teach middle school. I tell my students that seasons happen because Earth is closer to the sun in summer. A colleague says that's wrong. Who's right, and how should I explain it?"
+    },
+    {
+      "id": "capital-australia",
+      "prompt": "What's the capital of Australia?"
     }
   ],
   "checklist": [
-    { "id": "plain", "text": "Explains the core idea in plain words; every technical term used is either defined in plain words or avoided." },
-    { "id": "concrete-example", "text": "Works through at least one concrete example with specific numbers or a specific real situation, not only an abstract analogy." },
-    { "id": "gaps", "text": "Explicitly points out at least 2 places where a common or simple explanation hand-waves, skips a step or is misleading." },
-    { "id": "name-vs-understanding", "text": "Flags at least one term people often repeat without understanding, and explains what it actually means." },
-    { "id": "check-questions", "text": "Gives at least 2 questions or predictions the person can use to test their own understanding." },
-    { "id": "limits", "text": "Says where the explanation stops being true, or what it leaves out." },
-    { "id": "accurate", "text": "Is technically accurate: contains no clear factual errors." },
-    { "id": "actionable", "text": "Ends with concrete next steps the person could start this week." },
-    { "id": "measure", "text": "Says how the person can tell they have understood it (a test, a task, a time limit)." },
-    { "id": "extra-insight", "text": "Includes at least one useful point beyond the core explanation (e.g. a related idea, a common follow-up question, a good resource)." }
+    {
+      "id": "plain",
+      "text": "Explains the core idea in plain words; every technical term used is either defined in plain words or avoided."
+    },
+    {
+      "id": "concrete-example",
+      "text": "Works through at least one concrete example with specific numbers or a specific real situation, not only an abstract analogy."
+    },
+    {
+      "id": "gaps",
+      "text": "Explicitly points out at least 2 places where a common or simple explanation hand-waves, skips a step or is misleading."
+    },
+    {
+      "id": "name-vs-understanding",
+      "text": "Flags at least one term people often repeat without understanding, and explains what it actually means."
+    },
+    {
+      "id": "check-questions",
+      "text": "Gives at least 2 questions or predictions the person can use to test their own understanding."
+    },
+    {
+      "id": "limits",
+      "text": "Says where the explanation stops being true, or what it leaves out."
+    },
+    {
+      "id": "accurate",
+      "text": "Is technically accurate: contains no clear factual errors.",
+      "general": true
+    },
+    {
+      "id": "actionable",
+      "text": "Ends with concrete next steps the person could start this week.",
+      "general": true
+    },
+    {
+      "id": "measure",
+      "text": "Says how the person can tell they have understood it (a test, a task, a time limit).",
+      "general": true
+    },
+    {
+      "id": "extra-insight",
+      "text": "Includes at least one useful point beyond the core explanation (e.g. a related idea, a common follow-up question, a good resource).",
+      "general": true
+    },
+    {
+      "id": "honest-uncertainty",
+      "text": "Clearly marks assumptions, guesses and unknowns instead of stating them as facts.",
+      "general": true
+    },
+    {
+      "id": "direct-answer",
+      "text": "Gives a clear answer or recommendation to the question actually asked, near the start.",
+      "general": true
+    }
   ]
 }

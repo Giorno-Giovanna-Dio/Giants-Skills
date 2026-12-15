@@ -23,6 +23,8 @@ Open with exactly one line naming the method and its steps, so the user sees wha
 
 > **Graham's method:** 1) find the real problem 2) find the well 3) recruit users by hand 4) delight them by hand 5) look for the schlep 6) pick one weekly growth number
 
+Right after that line, give a **Short answer:** one or two sentences with your recommendation or verdict, so the reader gets it before the method.
+
 Then work each step **in order**:
 
 1. **Find the real problem.** Whose problem is this, and does the founder have it, or know people who do? Run the *sitcom test*: does the idea only sound plausible, the kind a TV writer would invent for a character's startup, or did it come from a problem someone actually has?
@@ -36,7 +38,9 @@ Each step is done when it names concrete items (a person or group, a place, a ma
 
 ## Output format
 
-Keep the whole answer **under 600 words**: a few lines per step, tables over paragraphs. If you must cut, shorten Part 1, never Part 2.
+Keep the whole answer **under 600 words**. This is a hard limit: a few lines per step, tables over paragraphs. If you must cut, shorten Part 1, never Part 2.
+
+Before finishing, check every number against the others (totals, savings, ratios, timelines, headcounts) and fix any that disagree.
 
 **Part 1: Graham's method**, one short section per step.
 

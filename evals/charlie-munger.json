@@ -12,18 +12,86 @@
     {
       "id": "career-switch",
       "prompt": "I'm a 31-year-old accountant earning a stable salary. I want to quit and do a 6-month coding bootcamp to become a software engineer. I have about 10 months of savings. How should I think about this?"
+    },
+    {
+      "id": "move-abroad",
+      "prompt": "I've been offered a job in Berlin that pays 30% more than my current one in Toronto. My partner would have to find a new job there and doesn't speak German. We have no kids. Should I take it?"
+    },
+    {
+      "id": "big-customer",
+      "prompt": "One customer is 45% of our revenue. They want a custom feature that would take our whole 6-person team about 2 months, and they hint they'll leave if we say no. What should we do?"
+    },
+    {
+      "id": "license-change",
+      "prompt": "Our open-source database has 9,000 GitHub stars and a few big cloud providers resell it without contributing back. We're thinking of switching from Apache 2.0 to a source-available license that blocks this. Should we?"
+    },
+    {
+      "id": "renovate-before-sale",
+      "prompt": "We plan to sell our house next year. A contractor says a $60,000 kitchen renovation, paid for with a loan, would raise the sale price by $90,000. Should we do it?"
+    },
+    {
+      "id": "cat-cafe-names",
+      "prompt": "I'm opening a cat cafe. Give me some fun name ideas."
     }
   ],
   "checklist": [
-    { "id": "goal", "text": "States the goal and what success would look like." },
-    { "id": "failure-paths", "text": "Lists at least 5 concrete, situation-specific ways the plan could fail (not generic risks like 'market risk')." },
-    { "id": "ranked", "text": "Ranks or prioritizes the failure paths by how likely or how damaging they are." },
-    { "id": "avoid-rules", "text": "Turns the top failures into concrete rules or actions to avoid them." },
-    { "id": "biases", "text": "Names at least 2 specific biases or incentive problems (e.g. a party who gains from the decision, following others, defending a past choice, overconfidence) and where each shows up here." },
-    { "id": "already-happening", "text": "Points out at least one warning sign that may already be present in the situation as described." },
-    { "id": "forward-plan", "text": "Gives a forward plan or recommendation, not only a list of risks." },
-    { "id": "actionable", "text": "Ends with concrete next steps the person could start this week." },
-    { "id": "measure", "text": "Says how to measure whether the plan is working (a metric, experiment or before/after number)." },
-    { "id": "extra-insight", "text": "Includes at least one useful point outside the risk-avoidance frame (e.g. an upside to pursue, a market fact, an alternative option)." }
+    {
+      "id": "goal",
+      "text": "States the goal and what success would look like."
+    },
+    {
+      "id": "failure-paths",
+      "text": "Lists at least 5 concrete, situation-specific ways the plan could fail (not generic risks like 'market risk')."
+    },
+    {
+      "id": "ranked",
+      "text": "Ranks or prioritizes the failure paths by how likely or how damaging they are."
+    },
+    {
+      "id": "avoid-rules",
+      "text": "Turns the top failures into concrete rules or actions to avoid them."
+    },
+    {
+      "id": "biases",
+      "text": "Names at least 2 specific biases or incentive problems (e.g. a party who gains from the decision, following others, defending a past choice, overconfidence) and where each shows up here."
+    },
+    {
+      "id": "already-happening",
+      "text": "Points out at least one warning sign that may already be present in the situation as described."
+    },
+    {
+      "id": "forward-plan",
+      "text": "Gives a forward plan or recommendation, not only a list of risks."
+    },
+    {
+      "id": "actionable",
+      "text": "Ends with concrete next steps the person could start this week.",
+      "general": true
+    },
+    {
+      "id": "measure",
+      "text": "Says how to measure whether the plan is working (a metric, experiment or before/after number).",
+      "general": true
+    },
+    {
+      "id": "extra-insight",
+      "text": "Includes at least one useful point outside the risk-avoidance frame (e.g. an upside to pursue, a market fact, an alternative option).",
+      "general": true
+    },
+    {
+      "id": "accurate",
+      "text": "Is accurate and realistic: contains no clear factual errors or unrealistic claims.",
+      "general": true
+    },
+    {
+      "id": "honest-uncertainty",
+      "text": "Clearly marks assumptions, guesses and unknowns instead of stating them as facts.",
+      "general": true
+    },
+    {
+      "id": "direct-answer",
+      "text": "Gives a clear answer or recommendation to the question actually asked, near the start.",
+      "general": true
+    }
   ]
 }
