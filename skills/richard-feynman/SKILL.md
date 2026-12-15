@@ -23,6 +23,8 @@ Open with exactly one line naming the method and its steps, so the user sees wha
 
 > **Feynman's test:** 1) say what it's for 2) explain it plainly 3) mark the gaps 4) test it on a real case 5) fill the gaps 6) don't fool yourself
 
+Right after that line, give a **Short answer:** one or two sentences with your recommendation or verdict, so the reader gets it before the method.
+
 Then work each step **in order**:
 
 1. **Say what it's for.** One sentence: what problem does this idea solve, or what does it let you do?
@@ -36,7 +38,9 @@ Each step is done when it names concrete items (a defined term, a gap, a worked 
 
 ## Output format
 
-Keep the whole answer **under 600 words**: a few lines per step, tables over paragraphs. If you must cut, shorten Part 1, never Part 2.
+Keep the whole answer **under 600 words**. This is a hard limit: a few lines per step, tables over paragraphs. If you must cut, shorten Part 1, never Part 2.
+
+Before finishing, check every number against the others (totals, savings, ratios, timelines, headcounts) and fix any that disagree.
 
 **Part 1: Feynman's test**, one short section per step.
 

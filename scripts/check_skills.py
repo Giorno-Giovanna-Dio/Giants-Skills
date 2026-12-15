@@ -21,6 +21,8 @@ REQUIRED_TEXT = {
     "Open with exactly one line naming the method": "shows the steps up front (see-under-the-hood rule)",
     "**on top of** your normal best answer": "is an add-on, not a replacement",
     "under 600 words": "has the length limit",
+    "**Short answer:**": "gives the recommendation before the method (direct-answer fix)",
+    "check every number against the others": "checks its own numbers (accuracy fix)",
     "**Part 1:": "has the method part",
     "**Part 2: Anything else worth knowing.**": "keeps what plain Claude would say",
     "**Measure:**": "ends Part 2 with a measure",

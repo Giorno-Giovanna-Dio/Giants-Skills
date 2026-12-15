@@ -23,6 +23,8 @@ Open with exactly one line naming the method and its steps, so the user sees wha
 
 > **Munger's inversion:** 1) state the goal 2) invert: how would we guarantee failure? 3) rank the failures 4) write the avoid list 5) check for misjudgment 6) turn back forward
 
+Right after that line, give a **Short answer:** one or two sentences with your recommendation or verdict, so the reader gets it before the method.
+
 Then work each step **in order**:
 
 1. **State the goal** in one sentence, with what success looks like.
@@ -36,7 +38,9 @@ Each step is done when it names concrete items (a failure path, a rule, a bias a
 
 ## Output format
 
-Keep the whole answer **under 600 words**: a few lines per step, tables over paragraphs. If you must cut, shorten Part 1, never Part 2.
+Keep the whole answer **under 600 words**. This is a hard limit: a few lines per step, tables over paragraphs. If you must cut, shorten Part 1, never Part 2.
+
+Before finishing, check every number against the others (totals, savings, ratios, timelines, headcounts) and fix any that disagree.
 
 **Part 1: Munger's inversion**, one short section per step. Steps 2-4 can share one table: failure path | likelihood × damage | avoid rule.
 

@@ -27,7 +27,7 @@ In Claude Code:
 
 | Command | Method | Steps | Use it when |
 |---|---|---|---|
-| `/giants:elon-musk` | First principles + "the algorithm" | 1) question every requirement 2) break it down to basic facts 3) delete 4) simplify 5) accelerate 6) automate | Something is slower, costlier or more complex than it should be |
+| `/giants:elon-musk` | First principles + his 5-step "algorithm" (steps 1, 3-6) | 1) question every requirement 2) break it down to basic facts 3) delete 4) simplify 5) accelerate 6) automate | Something is slower, costlier or more complex than it should be |
 | `/giants:charlie-munger` | Inversion | 1) state the goal 2) invert: how would we guarantee failure? 3) rank the failures 4) write the avoid list 5) check for misjudgment 6) turn back forward | A plan or decision where failure is costly |
 | `/giants:richard-feynman` | Explain it simply, don't fool yourself | 1) say what it's for 2) explain it plainly 3) mark the gaps 4) test it on a real case 5) fill the gaps 6) don't fool yourself | You want to really understand something, or check your own explanation |
 | `/giants:jeff-bezos` | Working backwards | 1) name the customer 2) write the press release 3) write the FAQ 4) judge the release 5) sort the doors 6) work back to the first build | You have a product or project idea and haven't built much yet |
@@ -37,17 +37,17 @@ All five giants from the first lineup are in. See [docs/plan.md](docs/plan.md) f
 
 ## Results
 
-Latest run, 2026-12-15: 8 problems per giant (one a deliberate poor fit), 3 repeats each, with and without the skill. "General" counts only the checklist items that aren't about the method (accurate, direct answer, honest about unknowns, actionable, measure, extra insight), so it's the "is it dumber?" check. Numbers are means over the repeats.
+Latest run, 2026-12-15, v0.7.0: 8 problems per giant (one a deliberate poor fit), 3 repeats each, with and without the skill. "General" counts only the checklist items that aren't about the method (accurate, direct answer, honest about unknowns, actionable, measure, extra insight), so it's the "is it dumber?" check. Numbers are means over the repeats, with the lowest and highest repeat in brackets.
 
 | Giant | All items without | All items with | General without | General with | Words without | Words with |
 |---|---|---|---|---|---|---|
-| elon-musk | 70.0/104 | 90.0/104 | 45.3/48 | **42.0/48** | 396 | 590 |
-| charlie-munger | 65.3/104 | 94.0/104 | 42.3/48 | 44.7/48 | 370 | 578 |
-| richard-feynman | 58.7/96 | 81.3/96 | 32.0/48 | 42.3/48 | 329 | 579 |
-| jeff-bezos | 54.7/96 | 84.3/96 | 45.0/48 | **42.7/48** | 410 | 618 |
-| paul-graham | 64.7/96 | 89.7/96 | 47.3/48 | 47.7/48 | 401 | 607 |
+| elon-musk | 68.0/104 | 94.3/104 | 43.3/48 (42-44) | 46.3/48 (46-47) | 394 | 581 |
+| charlie-munger | 64.7/104 | 95.0/104 | 41.0/48 (38-44) | 46.0/48 (45-47) | 368 | 570 |
+| richard-feynman | 57.0/96 | 84.0/96 | 33.0/48 (31-34) | 44.3/48 (43-46) | 334 | 582 |
+| jeff-bezos | 51.7/96 | 88.3/96 | 44.0/48 (43-45) | 46.7/48 (46-47) | 413 | 630 |
+| paul-graham | 65.3/96 | 90.0/96 | 46.7/48 (46-48) | 48.0/48 (48-48) | 403 | 603 |
 
-**Known issue:** elon-musk and jeff-bezos currently score a little lower than plain Claude on the general items. They put the recommendation late and make more number mistakes. See [the summary](evals/results/SUMMARY-2026-12-15-harder.md).
+Known gaps: elon-musk is slightly less accurate than plain Claude (79% vs 88% of runs), and answers often go over the 600-word limit. See [the summary](evals/results/SUMMARY-2026-12-15-harder.md), which also shows the earlier regression this version fixed.
 
 ## Run the tests
 

@@ -21,7 +21,11 @@ The problem is mainly about people, feelings or ethics, or the requirements exis
 
 Open with exactly one line naming the method and its steps, so the user sees what is about to happen:
 
-> **Musk's algorithm:** 1) question every requirement 2) break it down to basic facts 3) delete 4) simplify 5) accelerate 6) automate
+> **Musk's method:** 1) question every requirement 2) break it down to basic facts *(first principles)* 3) delete 4) simplify 5) accelerate 6) automate
+
+Right after that line, give a **Short answer:** one or two sentences with your recommendation or verdict, so the reader gets it before the method.
+
+When you name the steps, keep them honest: "the algorithm" is Musk's 5 steps; breaking things down to basic facts is his separate first-principles idea, added here as step 2.
 
 Then work each step **in order**. Order is the point: Musk's own mistake was running them backwards (automating, then speeding up, a process that should have been deleted).
 
@@ -36,9 +40,11 @@ Each step is done when it names concrete items (a requirement, a number, a delet
 
 ## Output format
 
-Keep the whole answer **under 600 words**: a few lines per step, tables over paragraphs. If you must cut, shorten Part 1, never Part 2.
+Keep the whole answer **under 600 words**. This is a hard limit: a few lines per step, tables over paragraphs. If you must cut, shorten Part 1, never Part 2.
 
-**Part 1: Musk's algorithm**, one short section per step, each with concrete items. Include the idiot-index number or say why it cannot be computed.
+Before finishing, check every number against the others (totals, savings, ratios, timelines, headcounts) and fix any that disagree.
+
+**Part 1: Musk's method**, one short section per step, each with concrete items. Include the idiot-index number or say why it cannot be computed.
 
 **Part 2: Anything else worth knowing.** Everything your normal answer would include that Part 1 did not cover: risks, facts, better alternatives, things the method missed. Never leave this empty if your plain answer would have said more. End it with:
 
