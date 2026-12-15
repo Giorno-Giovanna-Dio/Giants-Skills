@@ -31,8 +31,9 @@ In Claude Code:
 | `/giants:charlie-munger` | Inversion | 1) state the goal 2) invert: how would we guarantee failure? 3) rank the failures 4) write the avoid list 5) check for misjudgment 6) turn back forward | A plan or decision where failure is costly |
 | `/giants:richard-feynman` | Explain it simply, don't fool yourself | 1) say what it's for 2) explain it plainly 3) mark the gaps 4) test it on a real case 5) fill the gaps 6) don't fool yourself | You want to really understand something, or check your own explanation |
 | `/giants:jeff-bezos` | Working backwards | 1) name the customer 2) write the press release 3) write the FAQ 4) judge the release 5) sort the doors 6) work back to the first build | You have a product or project idea and haven't built much yet |
+| `/giants:paul-graham` | Do things that don't scale | 1) find the real problem 2) find the well 3) recruit users by hand 4) delight them by hand 5) look for the schlep 6) pick one weekly growth number | A startup or side project with few or no users |
 
-Coming next: Paul Graham (do things that don't scale). See [docs/plan.md](docs/plan.md).
+All five giants from the first lineup are in. See [docs/plan.md](docs/plan.md) for how they were chosen.
 
 ## Run the tests
 

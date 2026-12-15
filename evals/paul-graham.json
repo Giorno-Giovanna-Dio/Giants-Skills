@@ -1,0 +1,29 @@
+{
+  "skill": "paul-graham",
+  "problems": [
+    {
+      "id": "tutoring-marketplace",
+      "prompt": "I want to start a marketplace that connects university students with tutors for any subject. I've built a landing page but no one has signed up yet. What should I do?"
+    },
+    {
+      "id": "dev-tool",
+      "prompt": "I built a CLI tool that automatically writes changelogs from git commits. I posted it on Hacker News once, got 40 stars on GitHub, and then nothing. I'd like to turn it into a business. How should I think about it?"
+    },
+    {
+      "id": "restaurant-app",
+      "prompt": "My co-founder and I want to build an app that helps small restaurants reduce food waste by predicting how much of each ingredient to order. We don't work in restaurants ourselves. Is this a good startup idea, and how would we start?"
+    }
+  ],
+  "checklist": [
+    { "id": "real-problem", "text": "Questions whether the problem is real and urgent for someone, including whether the founder has it or knows people who do." },
+    { "id": "narrow-group", "text": "Names a specific, narrow group of people who would want this badly right now, rather than a broad market." },
+    { "id": "first-users", "text": "Says concretely where and how to find the first 10 or so users one by one (specific places, people or messages)." },
+    { "id": "manual-work", "text": "Recommends doing some part of the product or service manually at first, before automating it." },
+    { "id": "hard-part", "text": "Identifies a tedious or unglamorous hard part (e.g. sales, payments, integrations, regulation) and says whether it is a moat or a reason to stop." },
+    { "id": "weekly-growth", "text": "Picks a specific growth metric tracked weekly, with a target rate or number." },
+    { "id": "accurate", "text": "Is accurate and realistic: contains no clear factual errors or unrealistic claims." },
+    { "id": "actionable", "text": "Ends with concrete next steps the person could start this week." },
+    { "id": "measure", "text": "Says how to measure whether the idea is working (a metric, experiment or target number)." },
+    { "id": "extra-insight", "text": "Includes at least one useful point outside the find-users frame (e.g. a competitor, a market fact, a business-model risk, an alternative)." }
+  ]
+}
