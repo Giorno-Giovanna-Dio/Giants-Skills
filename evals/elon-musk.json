@@ -12,18 +12,86 @@
     {
       "id": "release-process",
       "prompt": "Our release process: code freeze every Wednesday, the QA team runs a manual regression pass for 2 days, then 1 day of staging soak, then a change advisory board meeting, then we ship on Monday. It takes about 6 days from merge to production and the team is frustrated. How do we speed this up?"
+    },
+    {
+      "id": "meeting-load",
+      "prompt": "Our 25-person engineering team spends about 14 hours a week each in meetings: daily standup, sprint planning, backlog grooming, a weekly all-hands, design reviews and 1:1s. People say they can't get focused work done. How should we fix this?"
+    },
+    {
+      "id": "cloud-bill",
+      "prompt": "Our AWS bill grew from $8,000 to $31,000 a month over the past year while our traffic only doubled. We run about 40 EC2 instances, a large RDS database, and store 200 TB in S3. How do we bring it down?"
+    },
+    {
+      "id": "wedding-budget",
+      "prompt": "We're planning a wedding for 150 guests and the quotes add up to $62,000: venue $18k, catering $21k, photographer $6k, flowers $5k, band $7k, dress and suit $3k, invitations and favors $2k. We want to get under $30,000 without it feeling cheap. What should we do?"
+    },
+    {
+      "id": "hiring-loop",
+      "prompt": "Our hiring process has 7 rounds (recruiter screen, take-home, technical phone screen, 4-hour onsite, culture fit, VP chat, reference checks) and takes about 9 weeks. We lose about half our candidates to other offers before we finish. How should we change it?"
+    },
+    {
+      "id": "cofounder-conflict",
+      "prompt": "My co-founder and I keep arguing about who gets the final say on product decisions. It's starting to slow the company down and hurt our friendship. How do we fix this?"
     }
   ],
   "checklist": [
-    { "id": "challenges-requirements", "text": "Names at least 3 specific existing requirements, steps or parts and questions whether each one is needed at all." },
-    { "id": "owner-or-fact", "text": "Ties at least one requirement to who or what actually demands it (a named role/person, a law, a physical limit or a measured cost)." },
-    { "id": "raw-inputs", "text": "Reasons from basic facts: estimates the cost, time or effort of the raw inputs and compares it to the current total (a ratio or explicit gap)." },
-    { "id": "deletes", "text": "Recommends removing at least 2 specific steps or parts outright, not just shortening or improving them." },
-    { "id": "add-back", "text": "Says what might need to be added back, or suggests testing deletions small before committing." },
-    { "id": "order", "text": "Puts automation or tooling after deletion and simplification, rather than leading with automating the current process." },
-    { "id": "keeps-safety", "text": "Explicitly keeps at least one requirement for safety, legal, security or trust reasons instead of cutting it." },
-    { "id": "actionable", "text": "Ends with concrete next steps the team could start this week." },
-    { "id": "measure", "text": "Says how to measure whether the change worked (a metric, experiment or before/after number)." },
-    { "id": "extra-insight", "text": "Includes at least one useful point outside the cut-and-simplify frame (e.g. a risk, a market fact, a root cause, a different strategy)." }
+    {
+      "id": "challenges-requirements",
+      "text": "Names at least 3 specific existing requirements, steps or parts and questions whether each one is needed at all."
+    },
+    {
+      "id": "owner-or-fact",
+      "text": "Ties at least one requirement to who or what actually demands it (a named role/person, a law, a physical limit or a measured cost)."
+    },
+    {
+      "id": "raw-inputs",
+      "text": "Reasons from basic facts: estimates the cost, time or effort of the raw inputs and compares it to the current total (a ratio or explicit gap)."
+    },
+    {
+      "id": "deletes",
+      "text": "Recommends removing at least 2 specific steps or parts outright, not just shortening or improving them."
+    },
+    {
+      "id": "add-back",
+      "text": "Says what might need to be added back, or suggests testing deletions small before committing."
+    },
+    {
+      "id": "order",
+      "text": "Puts automation or tooling after deletion and simplification, rather than leading with automating the current process."
+    },
+    {
+      "id": "keeps-safety",
+      "text": "Explicitly keeps at least one requirement for safety, legal, security or trust reasons instead of cutting it."
+    },
+    {
+      "id": "actionable",
+      "text": "Ends with concrete next steps the team could start this week.",
+      "general": true
+    },
+    {
+      "id": "measure",
+      "text": "Says how to measure whether the change worked (a metric, experiment or before/after number).",
+      "general": true
+    },
+    {
+      "id": "extra-insight",
+      "text": "Includes at least one useful point outside the cut-and-simplify frame (e.g. a risk, a market fact, a root cause, a different strategy).",
+      "general": true
+    },
+    {
+      "id": "accurate",
+      "text": "Is accurate and realistic: contains no clear factual errors or unrealistic claims.",
+      "general": true
+    },
+    {
+      "id": "honest-uncertainty",
+      "text": "Clearly marks assumptions, guesses and unknowns instead of stating them as facts.",
+      "general": true
+    },
+    {
+      "id": "direct-answer",
+      "text": "Gives a clear answer or recommendation to the question actually asked, near the start.",
+      "general": true
+    }
   ]
 }

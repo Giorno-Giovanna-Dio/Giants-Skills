@@ -12,18 +12,82 @@
     {
       "id": "restaurant-app",
       "prompt": "My co-founder and I want to build an app that helps small restaurants reduce food waste by predicting how much of each ingredient to order. We don't work in restaurants ourselves. Is this a good startup idea, and how would we start?"
+    },
+    {
+      "id": "pet-insurance",
+      "prompt": "I want to build a website that compares pet insurance plans so owners can pick the best one. Is this a good startup idea, and how do I start?"
+    },
+    {
+      "id": "landlord-leases",
+      "prompt": "I'm building a tool that uses AI to help small landlords (1-10 units) write lease agreements and handle tenant notices. I have a working prototype and no users. What should I do next?"
+    },
+    {
+      "id": "campus-rides",
+      "prompt": "I'm a university student. I want to build an app that helps students at my school share rides home during holidays. How should I start?"
+    },
+    {
+      "id": "slow-saas",
+      "prompt": "Our scheduling software for dental clinics has 12 paying clinics after 18 months and grows by about 1 clinic a month. My co-founder wants to raise money for a sales team. What should we do?"
+    },
+    {
+      "id": "firm-retention",
+      "prompt": "I run a profitable 20-person accounting firm. Two of my best staff left this year. How do I improve employee retention?"
     }
   ],
   "checklist": [
-    { "id": "real-problem", "text": "Questions whether the problem is real and urgent for someone, including whether the founder has it or knows people who do." },
-    { "id": "narrow-group", "text": "Names a specific, narrow group of people who would want this badly right now, rather than a broad market." },
-    { "id": "first-users", "text": "Says concretely where and how to find the first 10 or so users one by one (specific places, people or messages)." },
-    { "id": "manual-work", "text": "Recommends doing some part of the product or service manually at first, before automating it." },
-    { "id": "hard-part", "text": "Identifies a tedious or unglamorous hard part (e.g. sales, payments, integrations, regulation) and says whether it is a moat or a reason to stop." },
-    { "id": "weekly-growth", "text": "Picks a specific growth metric tracked weekly, with a target rate or number." },
-    { "id": "accurate", "text": "Is accurate and realistic: contains no clear factual errors or unrealistic claims." },
-    { "id": "actionable", "text": "Ends with concrete next steps the person could start this week." },
-    { "id": "measure", "text": "Says how to measure whether the idea is working (a metric, experiment or target number)." },
-    { "id": "extra-insight", "text": "Includes at least one useful point outside the find-users frame (e.g. a competitor, a market fact, a business-model risk, an alternative)." }
+    {
+      "id": "real-problem",
+      "text": "Questions whether the problem is real and urgent for someone, including whether the founder has it or knows people who do."
+    },
+    {
+      "id": "narrow-group",
+      "text": "Names a specific, narrow group of people who would want this badly right now, rather than a broad market."
+    },
+    {
+      "id": "first-users",
+      "text": "Says concretely where and how to find the first 10 or so users one by one (specific places, people or messages)."
+    },
+    {
+      "id": "manual-work",
+      "text": "Recommends doing some part of the product or service manually at first, before automating it."
+    },
+    {
+      "id": "hard-part",
+      "text": "Identifies a tedious or unglamorous hard part (e.g. sales, payments, integrations, regulation) and says whether it is a moat or a reason to stop."
+    },
+    {
+      "id": "weekly-growth",
+      "text": "Picks a specific growth metric tracked weekly, with a target rate or number."
+    },
+    {
+      "id": "accurate",
+      "text": "Is accurate and realistic: contains no clear factual errors or unrealistic claims.",
+      "general": true
+    },
+    {
+      "id": "actionable",
+      "text": "Ends with concrete next steps the person could start this week.",
+      "general": true
+    },
+    {
+      "id": "measure",
+      "text": "Says how to measure whether the idea is working (a metric, experiment or target number).",
+      "general": true
+    },
+    {
+      "id": "extra-insight",
+      "text": "Includes at least one useful point outside the find-users frame (e.g. a competitor, a market fact, a business-model risk, an alternative).",
+      "general": true
+    },
+    {
+      "id": "honest-uncertainty",
+      "text": "Clearly marks assumptions, guesses and unknowns instead of stating them as facts.",
+      "general": true
+    },
+    {
+      "id": "direct-answer",
+      "text": "Gives a clear answer or recommendation to the question actually asked, near the start.",
+      "general": true
+    }
   ]
 }
