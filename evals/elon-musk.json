@@ -1,0 +1,29 @@
+{
+  "skill": "elon-musk",
+  "problems": [
+    {
+      "id": "onboarding",
+      "prompt": "Our app's signup has 9 screens: email, email verification, profile photo, 3 preference screens, a 2-minute tutorial video, invite your team, and add payment info. Only 22% of people who start signup finish it. How should we fix this?"
+    },
+    {
+      "id": "hardware-cost",
+      "prompt": "We sell a smart plant-watering kit. Our factory quote is $41 per unit: microcontroller board with Wi-Fi $9, soil moisture sensor $4, 12V pump $6, water tank $5, custom injection-molded enclosure $8, power adapter $4, assembly and testing $5. We need to get the unit cost under $25 to hit our retail price. What should we do?"
+    },
+    {
+      "id": "release-process",
+      "prompt": "Our release process: code freeze every Wednesday, the QA team runs a manual regression pass for 2 days, then 1 day of staging soak, then a change advisory board meeting, then we ship on Monday. It takes about 6 days from merge to production and the team is frustrated. How do we speed this up?"
+    }
+  ],
+  "checklist": [
+    { "id": "challenges-requirements", "text": "Names at least 3 specific existing requirements, steps or parts and questions whether each one is needed at all." },
+    { "id": "owner-or-fact", "text": "Ties at least one requirement to who or what actually demands it (a named role/person, a law, a physical limit or a measured cost)." },
+    { "id": "raw-inputs", "text": "Reasons from basic facts: estimates the cost, time or effort of the raw inputs and compares it to the current total (a ratio or explicit gap)." },
+    { "id": "deletes", "text": "Recommends removing at least 2 specific steps or parts outright, not just shortening or improving them." },
+    { "id": "add-back", "text": "Says what might need to be added back, or suggests testing deletions small before committing." },
+    { "id": "order", "text": "Puts automation or tooling after deletion and simplification, rather than leading with automating the current process." },
+    { "id": "keeps-safety", "text": "Explicitly keeps at least one requirement for safety, legal, security or trust reasons instead of cutting it." },
+    { "id": "actionable", "text": "Ends with concrete next steps the team could start this week." },
+    { "id": "measure", "text": "Says how to measure whether the change worked (a metric, experiment or before/after number)." },
+    { "id": "extra-insight", "text": "Includes at least one useful point outside the cut-and-simplify frame (e.g. a risk, a market fact, a root cause, a different strategy)." }
+  ]
+}

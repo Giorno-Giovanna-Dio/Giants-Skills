@@ -1,0 +1,44 @@
+# Giants-Skills
+
+Stand on the shoulders of giants. A Claude Code plugin where each skill runs one famous thinker's signature method on your problem.
+
+```
+/giants:elon-musk Our signup has 9 screens and only 22% of people finish it.
+```
+
+Each skill:
+
+- **Teaches a method, not a voice.** Claude follows the person's steps on your problem; it does not pretend to be them.
+- **Adds, never replaces.** Every answer has two parts: the giant's method, then "anything else worth knowing" (what plain Claude would have told you anyway).
+- **Comes from their own words.** Each skill has a `references/sources.md` with where every step comes from.
+- **Runs only when you type it.** It never switches on by itself.
+- **Is tested.** Each giant has problems in `evals/` that are run with and without the skill, with results in `evals/results/`.
+
+## Install
+
+In Claude Code:
+
+```
+/plugin marketplace add Giorno-Giovanna-Dio/Giants-Skills
+/plugin install giants@giants
+```
+
+## The giants
+
+| Command | Method | Steps | Use it when |
+|---|---|---|---|
+| `/giants:elon-musk` | First principles + "the algorithm" | 1) question every requirement 2) break it down to basic facts 3) delete 4) simplify 5) accelerate 6) automate | Something is slower, costlier or more complex than it should be |
+
+Coming next: Charlie Munger (inversion), Richard Feynman (explain it simply), Jeff Bezos (working backwards), Paul Graham (do things that don't scale). See [docs/plan.md](docs/plan.md).
+
+## Run the tests
+
+```
+python3 scripts/run_evals.py elon-musk
+```
+
+Needs the `claude` CLI, logged in. It answers each problem twice (with and without the skill), grades both against the same checklist, and saves the answers and scores to `evals/results/`.
+
+## License
+
+Apache-2.0

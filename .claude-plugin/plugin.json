@@ -1,0 +1,11 @@
+{
+  "name": "giants",
+  "version": "0.1.0",
+  "description": "Think with the methods of famous builders and thinkers. Each skill runs one person's signature method on your problem, sourced from their own words, on top of Claude's normal answer.",
+  "repository": "https://github.com/Giorno-Giovanna-Dio/Giants-Skills",
+  "license": "Apache-2.0",
+  "keywords": ["thinking", "mental-models", "first-principles", "decision-making", "skills"],
+  "skills": [
+    "./skills/elon-musk"
+  ]
+}
