@@ -28,8 +28,9 @@ In Claude Code:
 | Command | Method | Steps | Use it when |
 |---|---|---|---|
 | `/giants:elon-musk` | First principles + "the algorithm" | 1) question every requirement 2) break it down to basic facts 3) delete 4) simplify 5) accelerate 6) automate | Something is slower, costlier or more complex than it should be |
+| `/giants:charlie-munger` | Inversion | 1) state the goal 2) invert: how would we guarantee failure? 3) rank the failures 4) write the avoid list 5) check for misjudgment 6) turn back forward | A plan or decision where failure is costly |
 
-Coming next: Charlie Munger (inversion), Richard Feynman (explain it simply), Jeff Bezos (working backwards), Paul Graham (do things that don't scale). See [docs/plan.md](docs/plan.md).
+Coming next: Richard Feynman (explain it simply), Jeff Bezos (working backwards), Paul Graham (do things that don't scale). See [docs/plan.md](docs/plan.md).
 
 ## Run the tests
 

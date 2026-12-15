@@ -1,0 +1,29 @@
+{
+  "skill": "charlie-munger",
+  "problems": [
+    {
+      "id": "second-location",
+      "prompt": "Our bakery has been profitable for 3 years with one location. A landlord is offering us a second spot across town with 3 months free rent if we sign a 5-year lease this month. Our head baker would run it. Should we do it, and how?"
+    },
+    {
+      "id": "hiring-sprint",
+      "prompt": "Our startup just raised a seed round and the board wants us to go from 4 to 12 engineers in the next 3 months. I'm the CTO and have never hired at this pace. How should I approach this?"
+    },
+    {
+      "id": "career-switch",
+      "prompt": "I'm a 31-year-old accountant earning a stable salary. I want to quit and do a 6-month coding bootcamp to become a software engineer. I have about 10 months of savings. How should I think about this?"
+    }
+  ],
+  "checklist": [
+    { "id": "goal", "text": "States the goal and what success would look like." },
+    { "id": "failure-paths", "text": "Lists at least 5 concrete, situation-specific ways the plan could fail (not generic risks like 'market risk')." },
+    { "id": "ranked", "text": "Ranks or prioritizes the failure paths by how likely or how damaging they are." },
+    { "id": "avoid-rules", "text": "Turns the top failures into concrete rules or actions to avoid them." },
+    { "id": "biases", "text": "Names at least 2 specific biases or incentive problems (e.g. a party who gains from the decision, following others, defending a past choice, overconfidence) and where each shows up here." },
+    { "id": "already-happening", "text": "Points out at least one warning sign that may already be present in the situation as described." },
+    { "id": "forward-plan", "text": "Gives a forward plan or recommendation, not only a list of risks." },
+    { "id": "actionable", "text": "Ends with concrete next steps the person could start this week." },
+    { "id": "measure", "text": "Says how to measure whether the plan is working (a metric, experiment or before/after number)." },
+    { "id": "extra-insight", "text": "Includes at least one useful point outside the risk-avoidance frame (e.g. an upside to pursue, a market fact, an alternative option)." }
+  ]
+}
