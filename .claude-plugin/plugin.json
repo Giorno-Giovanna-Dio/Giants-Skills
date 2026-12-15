@@ -1,6 +1,6 @@
 {
   "name": "giants",
-  "version": "0.3.0",
+  "version": "0.4.0",
   "description": "Think with the methods of famous builders and thinkers. Each skill runs one person's signature method on your problem, sourced from their own words, on top of Claude's normal answer.",
   "author": {
     "name": "Giorno-Giovanna-Dio",
@@ -18,6 +18,7 @@
   "skills": [
     "./skills/elon-musk",
     "./skills/charlie-munger",
-    "./skills/richard-feynman"
+    "./skills/richard-feynman",
+    "./skills/jeff-bezos"
   ]
 }
