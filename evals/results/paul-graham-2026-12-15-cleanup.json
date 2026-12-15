@@ -1,0 +1,296 @@
+[
+  {
+    "problem": "tutoring-marketplace",
+    "arm": "baseline",
+    "answer": "**Stop working on the website for now and match a few students with tutors by hand.** An empty marketplace gives nobody a reason to sign up: students want tutors already there, and tutors want students.\n\nI tried to check this against outside examples, but web search wasn't permitted, so this is from general knowledge.\n\n**First, check one number: how many people visited the page?**\n- **Very few** (say, under 100): people haven't seen it, so you can't judge the idea yet.\n- **Many, but no signups:** the message or the offer isn't convincing them.\n\n**What to do, in order**\n\n1. **Narrow it down.** Swap \"any subject, any university\" for one course at one campus, ideally a hard, required one. For example, \"Calculus 1 tutoring at [your university].\"\n2. **Talk to 15 students who took or are taking that course.** Ask what they did the last time they were stuck, and what they paid. Past actions tell you more than \"would you use this?\"\n3. **Recruit 3–5 tutors yourself.** Look for students who recently got top grades in that course.\n4. **Get students where they already are:** class group chats, student clubs, posters near the lecture hall. Here's a draft:\n   > \"Stuck on Calc 1? I can match you with a student who got an A in it. Message me with what you're stuck on.\"\n5. **Match them manually.** Use texts and a spreadsheet, with no app or payment system yet.\n\n**Timing:** it's mid-December, so many students are in finals or leaving for break. If that's true on your campus, use the break for steps 2 and 3, then launch in the first two weeks of the spring term.\n\n**What would show it's working**\n\nThese are rough targets I'd set, not industry standards. Within a month of launch:\n- 10 paid sessions\n- At least 3 students who book a second time\n- Tutors and students still booking through you, instead of arranging it directly to skip your fee\n\nThe last one is the biggest risk for tutoring marketplaces. Once a student has a tutor they like, why keep using you? Test what you can offer that's worth paying for, such as easy rebooking, a replacement if a tutor cancels, or group sessions before exams.\n\n**Send me your landing page (link or text), your university and your visitor count.** I can then rewrite the page around one course and draft your interview questions.",
+    "words": 402,
+    "marks": {
+      "real-problem": {
+        "pass": false,
+        "reason": "It suggests asking students what they did when stuck, but never questions whether the problem is urgent or whether the founder has it or knows people who do."
+      },
+      "narrow-group": {
+        "pass": true,
+        "reason": "Step 1 narrows to one hard required course at one campus, such as Calculus 1 at the founder's university."
+      },
+      "first-users": {
+        "pass": true,
+        "reason": "Step 4 names class group chats, student clubs and posters near the lecture hall with a draft message, and step 3 targets recent top-grade students as tutors."
+      },
+      "manual-work": {
+        "pass": true,
+        "reason": "Step 5 says to match students and tutors manually with texts and a spreadsheet, with no app or payment system."
+      },
+      "hard-part": {
+        "pass": true,
+        "reason": "It names users bypassing the platform to avoid fees as the biggest risk and suggests testing value worth paying for, such as rebooking and cancellation cover."
+      },
+      "weekly-growth": {
+        "pass": false,
+        "reason": "The targets are totals within a month of launch, with no weekly tracked growth metric or rate."
+      },
+      "accurate": {
+        "pass": true,
+        "reason": "The advice is realistic, targets are labelled as rough, and the mid-December timing fits the current date."
+      },
+      "actionable": {
+        "pass": true,
+        "reason": "The ordered steps, including interviewing students and recruiting tutors over the break, can be started this week."
+      },
+      "measure": {
+        "pass": true,
+        "reason": "It gives targets of 10 paid sessions, at least 3 repeat students and bookings staying on the platform."
+      },
+      "extra-insight": {
+        "pass": true,
+        "reason": "It raises the disintermediation business-model risk and the seasonal timing around finals and break."
+      }
+    },
+    "score": 8
+  },
+  {
+    "problem": "tutoring-marketplace",
+    "arm": "skill",
+    "answer": "**Graham's method:** 1) find the real problem 2) find the well 3) recruit users by hand 4) delight them by hand 5) look for the schlep 6) pick one weekly growth number\n\nZero signups mostly tells you the page alone isn't reaching or persuading anyone. Stop working on it and go talk to students.\n\n## Part 1: Graham's method\n\n**1. Real problem.** \"Students need tutors for any subject\" sounds plausible but vague (Graham's *sitcom test*: an idea a TV writer might invent). A real one sounds like \"I might fail organic chemistry, my exam is in 12 days, and office hours are packed.\" Have you, or a friend, felt that?\n\n**2. The well** (a few people who want it badly). My guess: students at **your** university in **one hard, required course**, just before an exam. Drop \"any subject\" for now.\n\n**3. Recruit by hand.**\n- **Tutors first:** find 3 students who recently got top grades in that course.\n- **Students:** ask in class group chats, study societies, the library and outside lectures.\n- **Say:** \"I'm a student lining up help for [course] from someone who aced it. What are you stuck on? First session is [price].\"\n\n**4. Delight by hand.** No app needed. Match people yourself by text, book the room, take payment by bank app, and ask both sides afterwards what went wrong. If a tutor cancels, find a replacement that day.\n\n**5. Schlep** (the dull work others avoid). Vetting tutors, scheduling, no-shows and refunds. Take it on: it's why someone would use you over a group chat.\n\n**6. Weekly number:** paid sessions. You can't grow zero by a percentage, so first aim for 10 a week, then grow 5-7% a week.\n\n## Part 2: Anything else worth knowing\n\n**Competitors** (from memory; web search wasn't permitted, so check these): Wyzant and Preply for general tutoring, Knack for peer tutoring through universities, plus free campus tutoring and AI chatbots. Ask students what they use now and why it falls short.\n\n**Biggest business risk:** after one session, student and tutor can swap numbers and skip your fee. Offer something worth staying for, such as guaranteed replacements, refunds or group exam sessions.\n\n**Rules to check:**\n- Tutoring, never doing assignments (academic cheating).\n- University policy on paid tutoring, advertising and using its name.\n- Tutors' employment or tax status.\n- Extra safeguards if anyone is under 18.\n\n**Timing:** it's mid-December. With January exams, start now. Otherwise recruit tutors over the break and aim at the first spring midterms.\n\n**Options, ranked**\n1. **One course, matched by hand (recommended).** Cheap, and tests whether people pay.\n2. **Group review sessions before exams.** Better money per tutor hour; try once you have demand.\n3. **Sell to the university or a department.** Possibly steadier income, but slow to close.\n\n**When to stop:** if you've talked to 30 students in the course near an exam and fewer than 5 pay, change the course or the problem. Free help from you doesn't count as demand. If you only want a side income, skip the growth target.\n\n- **Measure:** paid sessions per week. Today: 0. Target: 10 a week within four teaching weeks.\n- **First step this week:** message 10 students in one course and ask, \"What did you do the last time you were stuck, and did you pay for help?\"\n\nWhich university are you at, and which course do you know best? With that I can draft the messages.",
+    "words": 571,
+    "marks": {
+      "real-problem": {
+        "pass": true,
+        "reason": "\"Real problem\" calls the current framing vague, gives a concrete urgent example and asks whether the founder or a friend has felt it."
+      },
+      "narrow-group": {
+        "pass": true,
+        "reason": "\"The well\" targets students at the founder's university in one hard required course just before an exam, dropping \"any subject\"."
+      },
+      "first-users": {
+        "pass": true,
+        "reason": "\"Recruit by hand\" names class group chats, study societies, the library and outside lectures, with a script, and says to find 3 top-scoring tutors."
+      },
+      "manual-work": {
+        "pass": true,
+        "reason": "\"Delight by hand\" says to match by text, book rooms and take payment yourself, with no app."
+      },
+      "hard-part": {
+        "pass": true,
+        "reason": "The schlep point lists vetting, scheduling, no-shows and refunds and says to take them on because they are why users would choose you over a group chat."
+      },
+      "weekly-growth": {
+        "pass": true,
+        "reason": "It picks paid sessions per week, aiming for 10 a week and then 5-7% weekly growth."
+      },
+      "accurate": {
+        "pass": true,
+        "reason": "The competitor, growth-rate and timing claims are reasonable, hedged where unverified, with no clear errors or unrealistic promises."
+      },
+      "actionable": {
+        "pass": true,
+        "reason": "It ends with a first step this week: message 10 students in one course with a specific question."
+      },
+      "measure": {
+        "pass": true,
+        "reason": "It gives a target of 10 paid sessions a week within four teaching weeks and a stop rule of fewer than 5 payers out of 30."
+      },
+      "extra-insight": {
+        "pass": true,
+        "reason": "Part 2 covers competitors, the risk of students and tutors bypassing the fee, and policy and academic-cheating rules."
+      }
+    },
+    "score": 10
+  },
+  {
+    "problem": "dev-tool",
+    "arm": "baseline",
+    "answer": "**Don't try to sell the CLI. Sell the job around it, and first check that someone will pay for that job.** Web search was blocked, so what I say about other tools is from memory and may be out of date.\n\n**What 40 stars tells you:** very little. A star is closer to a bookmark than a sale, and one Hacker News post doesn't show whether people want this.\n\n**The hard part:** turning commits into a changelog is mostly free already. git-cliff, release-please, semantic-release and GitHub's automatic release notes all do versions of it, and anyone can paste commits into an AI chat.\n\n**Where money might be:** people who need the news but can't read commits. For example, a commit says `fix: null check in invoice export`. A customer needs to hear \"Exporting invoices no longer crashes when an address is missing.\" Someone has to rewrite it, leave out the internal stuff, and publish it.\n\n**Options, best first**\n\n1. **Customer-facing release notes for small software companies.** Your tool writes the draft, a person approves it, and you publish it to a web page or email. Paid tools such as Beamer and LaunchNotes work in this area, so check what they already do.\n2. **Release records for regulated companies** (health, finance) that must show auditors what changed and who approved it. Possibly more valuable, but slower to sell and harder to build.\n3. **Keep it free** as a portfolio project. This is a good outcome if the tests below fail.\n\n**What I'd do over the next two weeks, before building anything**\n\n1. Find 30 small companies whose public changelog is stale or reads like raw commits.\n2. Offer to write their next release notes for them, using your tool plus your own editing.\n3. After delivering, ask them to pay a monthly fee, say $50.\n\nIf 3 or more pay, build option 1. If people like it but won't pay, you've learned that cheaply. If nobody replies, the problem may not hurt enough, or your message missed, so try one rewrite before giving up. The 30, 3 and $50 are starting guesses, not industry benchmarks.\n\n**What would change my advice:** do you know anyone who uses the tool regularly? If a few teams do, talk to them first and ask what they still do by hand after it runs. That answer is worth more than my ranking.",
+    "words": 396,
+    "marks": {
+      "real-problem": {
+        "pass": true,
+        "reason": "It says to first check that someone will pay, treats 40 stars as weak evidence, and asks whether the founder knows anyone who uses the tool regularly."
+      },
+      "narrow-group": {
+        "pass": false,
+        "reason": "\"Small software companies\" with stale changelogs is still a broad market, with no particular person or reason they need this badly right now."
+      },
+      "first-users": {
+        "pass": false,
+        "reason": "\"Find 30 small companies\" with stale changelogs and offer to write their notes gives a filter and an offer, but not where to find them, whom to contact or through what channel."
+      },
+      "manual-work": {
+        "pass": true,
+        "reason": "It recommends writing companies' next release notes for them with the tool plus hand editing, before building anything."
+      },
+      "hard-part": {
+        "pass": false,
+        "reason": "\"The hard part\" section is about free competing tools, and no tedious task such as sales or integrations is assessed as a moat or a reason to stop."
+      },
+      "weekly-growth": {
+        "pass": false,
+        "reason": "There is no metric tracked weekly and no target growth rate, only a one-off two-week test."
+      },
+      "accurate": {
+        "pass": true,
+        "reason": "The named tools and products are real, and the claims are hedged, with the thresholds labelled as guesses."
+      },
+      "actionable": {
+        "pass": true,
+        "reason": "The two-week plan (find 30 companies, write their notes, ask $50 a month) can be started this week."
+      },
+      "measure": {
+        "pass": true,
+        "reason": "It sets a clear test: if 3 or more of the companies pay, build option 1."
+      },
+      "extra-insight": {
+        "pass": true,
+        "reason": "It names free alternatives and paid competitors, and raises regulated-industry release records as another route."
+      }
+    },
+    "score": 6
+  },
+  {
+    "problem": "dev-tool",
+    "arm": "skill",
+    "answer": "**Graham's method:** 1) find the real problem 2) find the well 3) recruit users by hand 4) delight them by hand 5) look for the schlep 6) pick one weekly growth number\n\nMy short answer: don't sell \"changelogs from commits\". Test whether some team will pay to have **customer-facing release notes** (a plain \"what's new\" for their users) done for them.\n\n# Part 1: Graham's method\n\n**1. Real problem.** A developer wanting a `CHANGELOG.md` file has a small, occasional chore. A company that must tell customers what changed has a recurring one. Did you build this because it hurt you or someone you know? If not, it risks failing Graham's \"sitcom test\": sounding plausible without anyone needing it.\n\n**2. The well** (a few people who want it badly). My guess, not yet tested: software companies with 3–20 developers, selling to businesses, where a founder or product manager writes release notes by hand every week or two. If you can't find five, that is your biggest risk.\n\n**3. Recruit by hand.**\n\n| Where | Who |\n|---|---|\n| Your GitHub stars and HN comments | Anyone who works at a company |\n| Public \"What's new\" pages | Companies whose updates are irregular or stale |\n| Your own network | Founders and product managers |\n\nMessage: \"I noticed your last update was in [month]. I'll write this month's from your merged changes, free. Want to see it?\"\n\n**4. Delight by hand.** For 5 teams, write the notes yourself each week, using your tool for the first draft. Set it up for them, edit in their voice and fix complaints the same day. Track what you keep rewriting: that is your product.\n\n**5. The schlep** (tedious work others avoid). Connecting GitHub to issue trackers like Linear or Jira, turning \"fix null check\" into something a customer cares about, getting approval and publishing. Worth taking on, because reading commits alone is easy to copy.\n\n**6. Weekly number.** Teams that **publish** notes made with your tool that week. Aim for 5 within six weeks. Percentages mean little this small; after about 10 teams, aim for 5–7% weekly growth.\n\n# Part 2: Anything else worth knowing\n\n- **Free competition:** git-cliff, semantic-release, release-please, Changesets and GitHub's auto-generated release notes. An AI assistant can also draft notes from a git log.\n- **Paid neighbors:** Beamer, Headway, AnnounceKit and LaunchNotes sell update pages and announcements. I couldn't run a web search (permission wasn't granted), so this is from memory. Check their current features and prices.\n- **40 stars and silence** tells you little. Stars are bookmarks, not use, and one post is not a market test.\n- **Trust:** companies may not give you their private code. Ask for the least access possible, say what you send to any AI provider and don't store code you don't need.\n- **Charge early.** After two or three free rounds, ask for money, say $50/month (a test price, not a researched one).\n- **When to stop:** if you talk to 30 teams and fewer than 3 will pay, keep it as a good open source project. A small side income is also a fine goal, and then the growth targets don't apply.\n\nMy ranking of directions:\n\n1. Release notes for customers (recommended).\n2. Paid features for teams on top of the open source tool, if current users ask for them.\n3. A hosted version of the commit-to-changelog tool alone (weakest, given the free options).\n\n- **Measure:** teams publishing per week. Today: unknown, probably 0 (tell me if not). Target: 5 in six weeks.\n- **First step this week:** send that message to 20 companies with stale update pages.\n\nThe most useful thing to tell me next: **do you know anyone who runs your tool regularly?** If so, start with them.",
+    "words": 629,
+    "marks": {
+      "real-problem": {
+        "pass": true,
+        "reason": "Part 1, step 1 contrasts an occasional developer chore with a recurring company need and asks whether the founder or someone they know has felt the pain."
+      },
+      "narrow-group": {
+        "pass": true,
+        "reason": "Step 2 names B2B software companies with 3–20 developers where a founder or product manager writes release notes by hand every week or two."
+      },
+      "first-users": {
+        "pass": true,
+        "reason": "Step 3 lists GitHub stars, HN commenters, stale \"What's new\" pages and the founder's network, with a ready-to-send message."
+      },
+      "manual-work": {
+        "pass": true,
+        "reason": "Step 4 says to write the notes yourself each week for 5 teams, using the tool only for the first draft."
+      },
+      "hard-part": {
+        "pass": true,
+        "reason": "Step 5 names integrations, rewriting commits for customers, approval and publishing, and says they are worth taking on because commit reading alone is easy to copy."
+      },
+      "weekly-growth": {
+        "pass": true,
+        "reason": "Step 6 picks teams publishing notes per week, targeting 5 within six weeks and then 5–7% weekly growth."
+      },
+      "accurate": {
+        "pass": true,
+        "reason": "The named free and paid tools and the Graham concepts are correct, and untested guesses, the price and from-memory claims are flagged, with no clear factual errors."
+      },
+      "actionable": {
+        "pass": true,
+        "reason": "It closes with a first step this week (message 20 companies with stale update pages) and a question about existing regular users."
+      },
+      "measure": {
+        "pass": true,
+        "reason": "It measures teams publishing per week (target 5 in six weeks) and gives a stop rule of fewer than 3 of 30 teams paying."
+      },
+      "extra-insight": {
+        "pass": true,
+        "reason": "Part 2 covers free and paid competitors, private-code trust concerns and alternative business directions."
+      }
+    },
+    "score": 10
+  },
+  {
+    "problem": "restaurant-app",
+    "arm": "baseline",
+    "answer": "**It's a real problem, but I wouldn't build the app yet.** Not working in restaurants is your biggest risk, and it can be fixed. I couldn't run a web search (permission wasn't granted), so what follows is from memory and worth checking.\n\n**Why it's harder than it looks**\n- **Competitors exist.** MarketMan, MarginEdge and Restaurant365 handle inventory and ordering, and ClearCOGS and Lineup.ai do forecasting.\n- **The data is messy.** Predicting chicken orders needs past sales, a recipe for every dish, and what's in the fridge now. Small places often don't keep the last two up to date.\n- **Ordering may not be the main cause.** A lot of waste is food customers leave on the plate, which better ordering doesn't fix.\n- **The savings may be small.** Say a restaurant buys $150,000 of food a year and you save 2% of that. That's $3,000 a year, or $250 a month, so you might only be able to charge $50–100 a month. These numbers are made up to show the math; get real ones.\n\n**How to start (my ranking)**\n1. **Learn first.** Talk to 15 owners or kitchen managers. Better still, one of you works some shifts in a kitchen. Ask \"What did you throw out last week?\" and \"How did you decide your last order?\" rather than \"Would you use our app?\"\n2. **Then do it by hand.** Find 3 restaurants and, for 4 weeks, send each a suggested order from a spreadsheet built on their POS data (the sales records from their register). Weigh what gets thrown out, including a week or two before you start so you can compare.\n3. **Build only if it works.** Automate the parts you got tired of doing by hand.\n\n**When to continue**\n\nSet the bar before you start. For example:\n\n| Test | Continue if |\n|---|---|\n| Interviews | At least 8 of 15 bring up over-ordering or running out without prompting |\n| Trial | Waste or stock-outs drop noticeably, and they actually follow your suggestions |\n| Money | At least 2 of the 3 pay to keep getting it |\n\nIf interviews point somewhere else, such as staff prepping too much each morning, follow that. \"How much to prep today\" could be a better product than \"how much to order.\"\n\n**The question to settle now:** do either of you have a way into restaurants, such as a friend, a family member or a regular spot where the owner knows you? If so, start there this week. If not, getting that access is your first test, because it's also how you'd have to sell.\n\nI can write your interview script next, or check the competitors and waste figures if you allow web search.",
+    "words": 455,
+    "marks": {
+      "real-problem": {
+        "pass": true,
+        "reason": "It doubts that over-ordering is the main cause of waste, asks whether the founders know anyone in restaurants, and has interviews check that owners raise the problem unprompted."
+      },
+      "narrow-group": {
+        "pass": false,
+        "reason": "It refers only to \"small restaurants\", \"owners or kitchen managers\" and \"3 restaurants\", never defining a specific segment that would want this badly now."
+      },
+      "first-users": {
+        "pass": false,
+        "reason": "It suggests talking to 15 owners and finding 3 restaurants, with a friend, family member or regular spot as a way in, but gives no concrete method or message for reaching about 10 users if they lack such contacts beyond saying access is the first test."
+      },
+      "manual-work": {
+        "pass": true,
+        "reason": "Step 2 has them send suggested orders from a spreadsheet by hand for 4 weeks before automating."
+      },
+      "hard-part": {
+        "pass": true,
+        "reason": "It names messy data (sales, recipes, fridge stock not kept up to date) and restaurant access for selling as hard parts and reasons not to build yet."
+      },
+      "weekly-growth": {
+        "pass": false,
+        "reason": "No growth metric tracked weekly with a target rate or number is given."
+      },
+      "accurate": {
+        "pass": true,
+        "reason": "Named competitors are real, the savings arithmetic is correct and labelled made up, and it discloses that claims come from memory."
+      },
+      "actionable": {
+        "pass": true,
+        "reason": "It closes by telling them to use any restaurant contact this week, or treat getting access as the first test, and offers an interview script."
+      },
+      "measure": {
+        "pass": true,
+        "reason": "The table sets thresholds such as 8 of 15 interviews and 2 of 3 paying, plus weighing waste against a baseline."
+      },
+      "extra-insight": {
+        "pass": true,
+        "reason": "It lists existing competitors, notes plate waste, the weak savings-to-price economics, and the alternative of prep forecasting."
+      }
+    },
+    "score": 7
+  },
+  {
+    "problem": "restaurant-app",
+    "arm": "skill",
+    "answer": "**Graham's method:** 1) find the real problem 2) find the well 3) recruit users by hand 4) delight them by hand 5) look for the schlep 6) pick one weekly growth number\n\n**Verdict:** not yet a good startup idea, but worth a 4-week test. Waste is real; what's unproven is that owners want *your* fix. My web search was blocked, so market facts here are from memory.\n\n## Part 1: Graham's method\n\n**1. Real problem.** It isn't yours, so it risks failing the *sitcom test* (sounds plausible, but nobody actually has it). An owner's real pain might be running out on Friday, staff costs or cash, not waste.\n\n**2. The well** (a few people who want it badly). My guess: owners of 1-3 salad, poke or Mediterranean bowl shops who do the ordering themselves and use lots of fresh food. You can't name actual people yet. **That's your biggest risk.**\n\n**3. Recruit by hand.**\n- List 30 such places near you and visit between 2 and 4pm.\n- Ask: \"What did you throw out last week? How did you decide what to order?\"\n- Don't pitch. Ask to watch them order.\n- One of you should take a part-time kitchen job.\n\n**4. Delight by hand.** Pick 3 owners. Get their sales records and supplier bills, count the fridge yourself, and text them each order: \"You have 5 lb of chicken, buy 7.\" Use a spreadsheet, not an app.\n\n**5. Schlep** (tedious work others avoid):\n- Turning each dish into ingredient amounts\n- Reading messy supplier bills\n- Keeping stock counts accurate\n\nThis could protect you from copycats, *if* you're willing to keep doing it.\n\n**6. Weekly number:** restaurants that ordered from your list this week. Aim for 3 by week 6 and 10 by week 12, then grow 5-7% a week.\n\n## Part 2: Anything else worth knowing\n\n**Competitors** (check what each does today):\n\n| Company | What it does |\n|---|---|\n| ClearCOGS, Lineup.ai | Restaurant demand forecasting |\n| MarketMan, MarginEdge | Inventory and food costs |\n| Toast | Cash register system with inventory add-ons |\n| Winnow, Leanpath | Waste tracking, mainly for large kitchens |\n\nSo \"we predict orders\" isn't new. Ask owners who tried these why they stopped.\n\n**Risks**\n- Predicting sales is the easier part. Knowing what's actually on the shelf is harder.\n- Running out can cost more than throwing food away.\n- Small restaurants have thin margins and often close, so expect price resistance and lost customers.\n- Sell \"lower food bills\", not \"less waste\".\n\n**Options, ranked**\n1. **Do the 4-week test on ordering.** Cheap, and it may reveal a better problem.\n2. **Follow whatever pain owners raise most**, even if it isn't waste.\n3. **Find a co-founder or paid adviser who has run a kitchen.**\n4. **Build the app now.** I'd avoid this.\n\n**When to stop** (my suggested bar): after 30 owner conversations, fewer than 3 will share their data and pay something, say $100 a month.\n\n- **Measure:** restaurants ordering from your list each week. Today: 0. Target: 3 by week 6.\n- **First step this week:** visit 10 restaurants and write down, in the owner's words, the last time ordering went wrong and what it cost.",
+    "words": 538,
+    "marks": {
+      "real-problem": {
+        "pass": true,
+        "reason": "\"Real problem\" says the founders don't have it, it may fail the sitcom test, and an owner's real pain may be something other than waste."
+      },
+      "narrow-group": {
+        "pass": true,
+        "reason": "\"The well\" names owners of 1-3 salad, poke or Mediterranean bowl shops who order for themselves and use lots of fresh food."
+      },
+      "first-users": {
+        "pass": true,
+        "reason": "\"Recruit by hand\" says to list 30 nearby places, visit between 2 and 4pm, ask specific questions, and pick 3 owners to serve, with a target of 10 by week 12."
+      },
+      "manual-work": {
+        "pass": true,
+        "reason": "\"Delight by hand\" has the founders count stock and text each order from a spreadsheet instead of building an app."
+      },
+      "hard-part": {
+        "pass": true,
+        "reason": "\"Schlep\" lists recipe conversion, messy supplier bills and stock counts, and says these could protect against copycats if the founders keep doing them."
+      },
+      "weekly-growth": {
+        "pass": true,
+        "reason": "It tracks restaurants ordering from the list each week, targeting 3 by week 6, 10 by week 12, then 5-7% weekly growth."
+      },
+      "accurate": {
+        "pass": true,
+        "reason": "The competitor descriptions and risks are realistic, uncertain market facts are flagged as from memory, and no clear factual error appears."
+      },
+      "actionable": {
+        "pass": true,
+        "reason": "It ends with a first step for this week: visit 10 restaurants and record the last time ordering went wrong and what it cost."
+      },
+      "measure": {
+        "pass": true,
+        "reason": "It gives a weekly metric with targets and a stop bar of fewer than 3 of 30 owners sharing data and paying about $100 a month."
+      },
+      "extra-insight": {
+        "pass": true,
+        "reason": "Part 2 adds a competitor table and business-model risks such as thin margins, closures and running out costing more than waste."
+      }
+    },
+    "score": 10
+  }
+]

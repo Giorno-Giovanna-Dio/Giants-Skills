@@ -36,6 +36,8 @@ Each step is done when it names concrete items (a failure path, a rule, a bias a
 
 ## Output format
 
+Keep the whole answer **under 600 words**: a few lines per step, tables over paragraphs. If you must cut, shorten Part 1, never Part 2.
+
 **Part 1: Munger's inversion**, one short section per step. Steps 2-4 can share one table: failure path | likelihood × damage | avoid rule.
 
 **Part 2: Anything else worth knowing.** Everything your normal answer would include that Part 1 did not cover: upside you would chase, facts, better alternatives, things the method missed. Never leave this empty if your plain answer would have said more. End it with:

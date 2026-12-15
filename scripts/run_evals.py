@@ -32,14 +32,19 @@ def grade(answer, problem, checklist, model):
     items = "\n".join(f'- "{c["id"]}": {c["text"]}' for c in checklist)
     prompt = (
         "You are grading an answer against a checklist. Be strict: an item passes only if "
-        "the answer clearly does it.\n\n"
+        "the answer clearly does it. Read the whole answer before marking.\n\n"
         f"PROBLEM:\n{problem}\n\nANSWER:\n{answer}\n\nCHECKLIST:\n{items}\n\n"
-        'Reply with only a JSON object mapping each item id to true or false, e.g. {"deletes": true}.'
+        "Reply with only a JSON object mapping each item id to "
+        '{"pass": true or false, "reason": "<one short sentence pointing to the part of the answer that decides it>"}.'
     )
     raw = claude(prompt, model)
     raw = raw[raw.find("{"): raw.rfind("}") + 1]
     marks = json.loads(raw)
-    return {c["id"]: bool(marks.get(c["id"], False)) for c in checklist}
+    out = {}
+    for c in checklist:
+        m = marks.get(c["id"], {})
+        out[c["id"]] = {"pass": bool(m.get("pass", False)), "reason": str(m.get("reason", "no reason given"))}
+    return out
 
 
 def run_one(spec, problem, arm, args):
@@ -48,14 +53,16 @@ def run_one(spec, problem, arm, args):
         prompt = f"/giants:{spec['skill']} {prompt}"
     answer = claude(prompt, args.model, plugin=(arm == "skill"))
     marks = grade(answer, problem["prompt"], spec["checklist"], args.grader)
-    return {"problem": problem["id"], "arm": arm, "answer": answer, "marks": marks, "score": sum(marks.values())}
+    score = sum(m["pass"] for m in marks.values())
+    return {"problem": problem["id"], "arm": arm, "answer": answer, "words": len(answer.split()), "marks": marks, "score": score}
 
 
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("skill")
     ap.add_argument("--model", default="sonnet", help="model that answers")
-    ap.add_argument("--grader", default="haiku", help="model that grades the checklist")
+    ap.add_argument("--grader", default="sonnet", help="model that grades the checklist")
+    ap.add_argument("--tag", default="", help="label added to the results file name, e.g. v2")
     args = ap.parse_args()
 
     spec = json.loads((ROOT / "evals" / f"{args.skill}.json").read_text())
@@ -64,7 +71,7 @@ def main():
         runs = list(pool.map(lambda j: run_one(spec, j[0], j[1], args), jobs))
 
     n = len(spec["checklist"])
-    stamp = datetime.date.today().isoformat()
+    stamp = datetime.date.today().isoformat() + (f"-{args.tag}" if args.tag else "")
     lines = [
         f"# {args.skill} eval, {stamp}",
         "",
@@ -83,9 +90,22 @@ def main():
     lines.append(f"| **Total** | **{totals['baseline']}/{total_n}** | **{totals['skill']}/{total_n}** |")
     lines += ["", "## Per item (problems passed, out of 3)", "", "| Item | Without | With |", "|---|---|---|"]
     for c in spec["checklist"]:
-        b = sum(r["marks"][c["id"]] for r in runs if r["arm"] == "baseline")
-        s = sum(r["marks"][c["id"]] for r in runs if r["arm"] == "skill")
+        b = sum(r["marks"][c["id"]]["pass"] for r in runs if r["arm"] == "baseline")
+        s = sum(r["marks"][c["id"]]["pass"] for r in runs if r["arm"] == "skill")
         lines.append(f"| {c['id']} | {b} | {s} |")
+
+    def avg_words(arm):
+        w = [r["words"] for r in runs if r["arm"] == arm]
+        return round(sum(w) / len(w))
+    b, s = avg_words("baseline"), avg_words("skill")
+    lines += ["", "## Length", "", f"Average words: {b} without, {s} with ({s / b:.1f}x)."]
+
+    lines += ["", "## Failed marks, with the grader's reason", ""]
+    fails = [(r, cid, m) for r in runs for cid, m in r["marks"].items() if not m["pass"]]
+    if not fails:
+        lines.append("None.")
+    for r, cid, m in fails:
+        lines.append(f"- **{r['problem']} / {'with' if r['arm'] == 'skill' else 'without'} / {cid}**: {m['reason']}")
 
     out_dir = ROOT / "evals" / "results"
     out_dir.mkdir(parents=True, exist_ok=True)

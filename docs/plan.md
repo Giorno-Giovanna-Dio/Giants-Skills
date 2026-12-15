@@ -24,6 +24,8 @@ Decided on 2026-12-15 in a grilling session.
 | 12 | Answer shape | Two parts: **1. The giant's method** (steps applied to the problem). **2. Anything else worth knowing** (risks, facts, better options Claude would normally mention). |
 | 13 | Tests | Each giant gets `evals/`: 3 test problems + a checklist (e.g. "listed at least 3 ways the plan fails?"). A script runs each problem with and without the skill via `claude -p` and counts checklist hits. Results saved to a file so anyone can rerun. |
 | 14 | Quality judge | **Not in v1.** No blind with/without judge. "Not dumber" is handled by the answer shape in #12. |
+| 17 | Grader (added 2026-12-15) | `sonnet` grades each checklist item and gives a one-line reason, saved with the results. `haiku` made visible mistakes on paul-graham. |
+| 18 | Length (added 2026-12-15) | Every skill keeps answers under 600 words; cut Part 1 before Part 2. Results report average words per arm. |
 | 15 | Router | **Not in v1.** No `/giants:ask`. Revisit if the lineup grows. |
 | 16 | License | Keep **Apache-2.0**. |
 
