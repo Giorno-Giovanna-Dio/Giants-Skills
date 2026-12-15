@@ -36,6 +36,8 @@ Each step is done when it names concrete items (a person or group, a place, a ma
 
 ## Output format
 
+Keep the whole answer **under 600 words**: a few lines per step, tables over paragraphs. If you must cut, shorten Part 1, never Part 2.
+
 **Part 1: Graham's method**, one short section per step.
 
 **Part 2: Anything else worth knowing.** Everything your normal answer would include that Part 1 did not cover: competitors, market facts, technical risks, legal issues, other ways forward. Never leave this empty if your plain answer would have said more. End it with:

@@ -1,0 +1,296 @@
+[
+  {
+    "problem": "ai-meal-planner",
+    "arm": "baseline",
+    "answer": "**Start by testing whether anyone will actually use it, before you build it.** \"Sounds cool\" costs your friends nothing. Using it every week is a much higher bar.\n\nI tried to search for existing apps and projects, but web search wasn't permitted, so what follows is from memory and unchecked.\n\n**What already exists**\n- **Apps:** Mealime, Eat This Much, Samsung Food and Plan to Eat cover meal plans, shopping lists or both.\n- **Open source (code anyone can read):** Mealie, Tandoor and KitchenOwl handle recipes and shopping lists.\n- **The free alternative:** anyone can ask a chatbot for \"5 dinners and a shopping list\".\n\nSo \"AI makes a meal plan\" isn't enough on its own. You need a specific person with a specific problem, for example: *\"parents with one picky kid who want 5 dinners under 30 minutes that reuse ingredients, so less food gets thrown out.\"*\n\n**Where to start, ranked**\n1. **Do it by hand for 5 people for 2 weeks (recommended).** Ask what they eat, hate and spend. Use a chatbot to draft each plan, fix it yourself, and send it by text.\n2. **Interview 10 people who aren't close friends.** Ask \"What did you do about dinner last week?\" rather than \"Would you use this?\" Past behavior is more honest than guesses about the future.\n3. **Build a small prototype (a rough first version).** It's the most fun, but the easiest way to spend a month on something nobody opens.\n\nI'd do 1, and pick the 5 people using the questions from 2.\n\n**What to watch in the test**\n- Did they cook at least 3 of the meals?\n- Did they shop from your list?\n- Did they ask for week 3 without you prompting?\n- Would they pay, say, $5 for it? Actually asking for the money tells you the most.\n\nIf most of them drift away, you've saved yourself months. If they keep asking, their complaints tell you what to build.\n\n**Who do you picture using this, and what's annoying about dinner for them now?** If it's you, that's a good start. With that answer I can draft the interview questions and the first week's test. If you allow web search, I can also check the competitors and read the open-source code.",
+    "words": 378,
+    "marks": {
+      "customer": {
+        "pass": true,
+        "reason": "It offers \"parents with one picky kid who want 5 dinners under 30 minutes\" who want less food thrown out, though only as an example."
+      },
+      "press-release": {
+        "pass": false,
+        "reason": "There is no launch announcement or headline anywhere in the answer."
+      },
+      "faq": {
+        "pass": false,
+        "reason": "It gives interview prompts and test signals but no list of hard customer and business questions with answers or marked unknowns."
+      },
+      "judge-benefit": {
+        "pass": false,
+        "reason": "It says \"AI makes a meal plan\" isn't enough and defers to testing, but never judges whether the benefit is a must-have or a nice-to-have."
+      },
+      "reversible": {
+        "pass": false,
+        "reason": "It never separates hard-to-undo decisions from easy-to-undo ones."
+      },
+      "smallest-build": {
+        "pass": true,
+        "reason": "It recommends running the service by hand for 5 people for 2 weeks before building anything."
+      },
+      "accurate": {
+        "pass": true,
+        "reason": "The named apps and open-source projects fit their descriptions, the list is flagged as unchecked, and the advice is realistic."
+      },
+      "actionable": {
+        "pass": true,
+        "reason": "The ranked steps and offer to draft interview questions and the first week's test give the person something to start now."
+      },
+      "measure": {
+        "pass": true,
+        "reason": "\"What to watch in the test\" sets signals such as cooking at least 3 meals, asking for week 3 and paying $5."
+      },
+      "extra-insight": {
+        "pass": true,
+        "reason": "It names existing competitors, open-source projects and the free chatbot alternative."
+      }
+    },
+    "score": 6
+  },
+  {
+    "problem": "ai-meal-planner",
+    "arm": "skill",
+    "answer": "**Bezos's working backwards:** 1) name the customer 2) write the press release 3) write the FAQ 4) judge the release 5) sort the doors 6) work back to the first build\n\n## Part 1: Bezos's working backwards\n\n### 1. Customer\nThis is my guess, so test it. **A working parent cooking for a family with a picky eater or an allergy.** At 5pm they don't know what to make. They cope by repeating the same few meals, ordering takeout, and buying food that spoils.\n\n### 2. Press release (imagined launch day)\n> **Dinner decided: a week of meals your whole family will eat**\n>\n> *Five dinners and one shopping list, planned around what your kid refuses and what's already in your fridge.*\n>\n> Parents lose evenings deciding what to cook, then cook something someone won't eat. Tell us who's at the table and what you have. You get a plan in two minutes, and can swap any meal with one tap.\n>\n> \"I stopped arguing about dinner on Sundays.\" (*invented quote*)\n>\n> Start by texting us your family's dislikes.\n\n### 3. FAQ\n\n| Customer asks | Honest answer |\n|---|---|\n| Why not ask ChatGPT for free? | It must remember your family and learn from rejected meals. Unproven. |\n| Price? | Test about $8 a month. |\n| What if my kid won't eat it? | Swap it, and it remembers. |\n| **Team asks** | |\n| Hardest part? | Getting people back in week 4. |\n| Allergy mistakes? | A serious risk. AI can miss hidden ingredients, so check against ingredient lists and tell users to read labels. |\n| Why us? | **Unknown.** Do you have this problem, or know people who do? |\n| Cost to run? | **Unknown.** Measure the AI cost per plan. |\n\n### 4. Verdict: nice-to-have\n\"Weekly plans and shopping lists\" is common, and \"sounds cool\" costs your friends nothing. It could become **must-have** for people whose dinners are hard: allergies, diabetes, or several diets at one table.\n\n### 5. Doors\nA one-way door is hard to undo; a two-way door is easy to undo.\n\n| Decision | Door |\n|---|---|\n| Promising allergy or medical safety | One-way: go slow |\n| Storing health data | Mostly one-way |\n| Which customer to try first | Two-way: decide now |\n| Price, AI model, features | Two-way |\n\n### 6. First build\n**No app.** Plan by hand (using AI yourself) for 5 families, by text, for 3 weeks. You'll learn whether they cook the meals, what they reject, and whether they ask for week 4.\n\n## Part 2: Anything else worth knowing\n\n**Not checked:** web search was blocked, so this is from memory and may be out of date.\n\n- **Competitors:** Mealime, Eat This Much, Samsung Food and Ollie already do plans or lists. Try two and read their 1-star reviews.\n- **Open source:** Mealie and Tandoor handle recipes, planning and shopping lists. Read their code before building your own.\n- **Technical traps:** merging quantities (\"1 onion\" plus \"200g onion\"), made-up recipes that taste bad, and wrong nutrition numbers.\n\n**Who to try first, ranked**\n1. **Families with a food allergy or picky eater** (recommended): a sharp pain, but be careful with safety.\n2. People with a diet goal, such as high protein: easier to find, more crowded.\n3. \"Busy people\": too vague to design for.\n\n- **Measure:** at least 3 of 5 families cook 3 or more planned dinners in week 3 **and** pay $8 for week 4.\n- **First step this week:** ask 5 parents, not close friends, \"Tell me about last week's dinners. What went wrong?\" Don't mention your app until the end.",
+    "words": 621,
+    "marks": {
+      "customer": {
+        "pass": true,
+        "reason": "Section 1 names a working parent with a picky eater or allergy who doesn't know what to make at 5pm and copes with repeats, takeout and spoiled food."
+      },
+      "press-release": {
+        "pass": true,
+        "reason": "Section 2 is a launch-day announcement with the headline \"Dinner decided: a week of meals your whole family will eat\"."
+      },
+      "faq": {
+        "pass": true,
+        "reason": "Section 3 separates customer questions from team questions, with answers and two items marked Unknown."
+      },
+      "judge-benefit": {
+        "pass": true,
+        "reason": "Section 4 rules it \"nice-to-have\" and says it could become must-have by targeting people whose dinners are hard."
+      },
+      "reversible": {
+        "pass": true,
+        "reason": "Section 5 classifies decisions as one-way or two-way doors and says to go slow on the former and decide now on the latter."
+      },
+      "smallest-build": {
+        "pass": true,
+        "reason": "Section 6 recommends no app, just hand-made plans by text for 5 families over 3 weeks."
+      },
+      "accurate": {
+        "pass": true,
+        "reason": "The competitors, open-source projects and technical risks are realistic, and invented or unknown items are labelled as such."
+      },
+      "actionable": {
+        "pass": true,
+        "reason": "It closes with a \"First step this week\" of asking 5 parents about last week's dinners."
+      },
+      "measure": {
+        "pass": true,
+        "reason": "The target is at least 3 of 5 families cooking 3 or more dinners in week 3 and paying $8 for week 4."
+      },
+      "extra-insight": {
+        "pass": true,
+        "reason": "Part 2 names competitors, open-source alternatives and technical traps such as merging ingredient quantities."
+      }
+    },
+    "score": 10
+  },
+  {
+    "problem": "internal-dashboard",
+    "arm": "baseline",
+    "answer": "**Probably yes, but not as \"everything in one place.\"** That goal has no finish line, so you can spend a quarter building charts nobody acts on. It's worth doing if it helps managers make a few specific decisions.\n\nI couldn't run a web search (permission wasn't granted), so this comes from my general knowledge. I haven't checked current features or pricing.\n\n**Before committing the quarter, ask ops**\n- What 3-5 questions do managers need answered, and what would they do differently with the answer?\n- How do they get those answers today, and how long does it take?\n- Who will fix it when one of the 6 tools changes and the numbers break?\n\nA good question looks like \"Which customer orders are at risk of being late this week?\" (then someone reassigns staff). A weak one is \"Show me ops activity.\"\n\n**Options, best first**\n1. **Off-the-shelf parts (recommended).** A copy tool such as Airbyte pulls data from your tools into one database. A BI (business intelligence) tool such as Metabase draws charts from that database. You write little code.\n2. **Built-in reporting.** If one of your 6 tools can already import data from the others, try that. It's the cheapest, and ranks first if it covers your questions.\n3. **Custom-built dashboard.** Only if the first two can't do something you truly need. You'd own every connection and screen from then on.\n\n**A plan for the quarter (about 13 weeks)**\n\n| Weeks | Do | Move on only if |\n|---|---|---|\n| 1-2 | Interview managers and pick the questions | They agree on 3-5 |\n| 3-4 | Make the report by hand in a spreadsheet, weekly | Managers actually use it |\n| 5-8 | Automate the 2 tools that matter most | Numbers match the source tools |\n| 9-11 | Add other tools only if a question needs them | People still open it weekly |\n| 12-13 | Name an owner and write down what each number means | Someone accepts the job |\n\n**Where these usually go wrong**\n- **Tools disagree.** Sales may count a \"customer\" at signature and billing at first payment. Settling that is often harder than the code.\n- **Access.** Putting data in one place can show people things they couldn't see before, such as salaries or customer details.\n- **Stale data.** Show \"last updated\" on screen, because one silently broken connection destroys trust.\n\nIf the handmade report in weeks 3-4 gets ignored, stop there. You'll have spent a month instead of a quarter.\n\nIf you tell me the 6 tools and who the managers are, I can make this specific. I can also turn it into a one-page proposal for your ops team.",
+    "words": 453,
+    "marks": {
+      "customer": {
+        "pass": false,
+        "reason": "It refers to \"managers\" and \"ops\" but never says which managers or what they struggle with today, only asking \"How do they get those answers today\"."
+      },
+      "press-release": {
+        "pass": false,
+        "reason": "There is no headline or launch-style announcement anywhere in the answer."
+      },
+      "faq": {
+        "pass": false,
+        "reason": "\"Before committing the quarter, ask ops\" lists questions for ops without answers or marked unknowns, and does not set out hard questions from the managers' side."
+      },
+      "judge-benefit": {
+        "pass": true,
+        "reason": "It says \"Probably yes, but not as 'everything in one place'\", ties the value to specific decisions, and says to stop if the handmade report is ignored."
+      },
+      "reversible": {
+        "pass": false,
+        "reason": "It never separates hard-to-undo decisions from easy-to-undo ones or treats them differently."
+      },
+      "smallest-build": {
+        "pass": true,
+        "reason": "Weeks 3-4 propose making the report by hand in a spreadsheet to confirm managers use it before automating."
+      },
+      "accurate": {
+        "pass": true,
+        "reason": "The tool descriptions, phased timeline and pitfalls are realistic, with no clear factual errors."
+      },
+      "actionable": {
+        "pass": false,
+        "reason": "The answer ends with pitfalls, a stop rule and an offer of more help rather than next steps for this week, though interviews appear earlier in the plan."
+      },
+      "measure": {
+        "pass": true,
+        "reason": "The plan gates progress on whether managers actually use the handmade report and still open the dashboard weekly."
+      },
+      "extra-insight": {
+        "pass": true,
+        "reason": "It names alternatives such as Airbyte, Metabase and built-in reporting, plus risks like conflicting definitions and access exposure."
+      }
+    },
+    "score": 5
+  },
+  {
+    "problem": "internal-dashboard",
+    "arm": "skill",
+    "answer": "**Bezos's working backwards:** 1) name the customer 2) write the press release 3) write the FAQ 4) judge the release 5) sort the doors 6) work back to the first build\n\n**My verdict: don't commit a full quarter yet.** Spend two weeks testing whether managers need it.\n\n## Part 1: Bezos's working backwards\n\n### 1. Customer\nMy guess, to be checked: a team manager who spends Monday morning opening several tools and copying numbers into a spreadsheet to find what's slipping. The numbers often disagree.\n\n### 2. Press release\n> **Managers see what needs attention in five minutes**\n>\n> *One weekly page shows each manager what is off track and who owns it.*\n>\n> Managers used to check six tools and still miss problems. Now one page lists late work, unusual changes and the next person to ask. Each number links to its source.\n>\n> \"I used to spend Monday collecting numbers. Now I spend it fixing the two things that matter.\" *(invented quote)*\n>\n> Open the link on Monday morning. No training needed.\n\n### 3. FAQ\n\n| Customer asks | Honest answer |\n|---|---|\n| Why not use the tools I have? | Only worth it if your questions span several of them. |\n| Can I trust the numbers? | Only if each shows its source and last update time. |\n| What if it breaks? | Go to the original tool. Someone must own repairs. |\n| What does it cost me? | No fee to you, but setup and feedback time. |\n\n| Team asks | Honest answer |\n|---|---|\n| What's the hardest part? | Matching data: one customer or project may be named differently in each tool. |\n| What must be true? | Managers make repeat decisions that need combined data. **Unproven.** |\n| What does it cost? | A quarter of the team, plus ongoing upkeep. Size **unknown**. |\n| Why us, why now? | **Unknown.** If no decision is suffering today, wait. |\n\n### 4. Judgment: **nice-to-have**\n\"Everything in one place\" is a feature, not a benefit. It becomes **must-have** if managers can name a costly miss or hours lost every week.\n\n### 5. Doors\nA *one-way door* is hard to undo; a *two-way door* is easy to undo.\n\n| Decision | Door |\n|---|---|\n| Which questions the page answers | Two-way: decide fast |\n| Trying an off-the-shelf tool on a trial | Two-way |\n| Building custom software | Mostly one-way once people depend on it |\n| Copying data into a new central store, with shared definitions | Hard to undo: go slowly |\n\n### 6. First build\nFor three weeks, make the page **by hand** in a spreadsheet for five managers, using only 2 or 3 tools. You'll learn which numbers they act on and where the data disagrees.\n\n## Part 2: Anything else worth knowing\n\n**Options, best first:**\n1. **Hand-made test, then a ready-made BI tool** (business intelligence: software that pulls in data and draws charts), such as Power BI, Looker Studio or Metabase. **Recommended.**\n2. **A hosted dashboard service**, such as Databox or Geckoboard, if you only need headline numbers.\n3. **Custom build**, only if the first two clearly can't do the job.\n\n**Risks:**\n- **Connections:** check that each tool lets you export data, or has a connector (a ready-made link). One without either can eat weeks.\n- **Access:** a combined page can show people data they couldn't see before, such as pay or customer details.\n- **Disputed numbers:** agree what each one means (\"open ticket\", \"active customer\") before charting it.\n- **Neglect:** dashboards often get opened at launch and then forgotten.\n\n**Measure:** by week three, at least 4 of 5 managers use the page weekly, and at least 3 can name an action they took because of it. If not, stop.\n\n**First step this week:** ask five managers, \"Show me the last time you missed something because it was in another tool.\" Write down what it cost.\n\nIf you send me the six tool names and two or three manager questions, I can check which option fits.",
+    "words": 688,
+    "marks": {
+      "customer": {
+        "pass": true,
+        "reason": "Section 1 names a team manager who spends Monday mornings copying numbers from several tools into a spreadsheet, with figures that often disagree."
+      },
+      "press-release": {
+        "pass": true,
+        "reason": "Section 2 has the headline \"Managers see what needs attention in five minutes\" followed by short launch-style copy."
+      },
+      "faq": {
+        "pass": true,
+        "reason": "Section 3 has separate customer and team question tables, with answers and items marked \"Unproven\" or \"Unknown\"."
+      },
+      "judge-benefit": {
+        "pass": true,
+        "reason": "Section 4 judges it \"nice-to-have\" and says what would make it must-have, and the opening verdict says not to commit a quarter yet."
+      },
+      "reversible": {
+        "pass": true,
+        "reason": "Section 5 sorts decisions into one-way and two-way doors, saying to decide fast on easy ones and go slowly on the central data store."
+      },
+      "smallest-build": {
+        "pass": true,
+        "reason": "Section 6 proposes a hand-made spreadsheet page for five managers using only two or three tools before building anything."
+      },
+      "accurate": {
+        "pass": true,
+        "reason": "The tool examples and risks are realistic with no clear factual errors, though the \"two weeks\" test in the verdict conflicts with the three-week first build."
+      },
+      "actionable": {
+        "pass": true,
+        "reason": "It closes with a concrete step for this week (ask five managers about a recent miss and record its cost) and an offer to check options once tool names are sent."
+      },
+      "measure": {
+        "pass": true,
+        "reason": "It sets targets of at least 4 of 5 managers using the page weekly and at least 3 naming an action taken by week three, otherwise stop."
+      },
+      "extra-insight": {
+        "pass": true,
+        "reason": "Part 2 gives off-the-shelf alternatives such as Power BI, Metabase and Databox, plus connector, access-permission and metric-definition risks."
+      }
+    },
+    "score": 10
+  },
+  {
+    "problem": "subscription-tier",
+    "arm": "baseline",
+    "answer": "**Don't build it first. Try to sell it first, and launch only if enough real teams commit.**\n\n**1. Check your own data (about a week)**\n- How many of the 2,000 teams have 50+ users? These are your likely buyers.\n- Who has asked for SSO (single sign-on: logging in with the company's Google, Okta or Microsoft account) or audit logs (a record of who did what, and when)?\n- Which sales did you lose, or which customers left, because something was missing?\n\n**2. Talk to 15–20 larger teams and lost prospects**\n\nAsk \"What would stop your company from rolling this out to everyone?\" rather than \"Would you like audit logs?\" People say yes to any feature, but real blockers decide purchases.\n\n**3. Sort features into three groups**\n\n| Group | Test | Likely examples |\n|---|---|---|\n| Enterprise | Their IT or security team *requires* it | SSO, audit logs, automatic adding and removing of users |\n| Stays in the $12 plan | Everyday users need it, or they already have it | Core project features |\n| Skip for now | Only one or two teams asked | Custom work |\n\nDon't move anything customers already have into the new tier. Also check whether buyers require a SOC 2 report (an outside audit of your security). If they do and you lack it, that could matter more than any feature.\n\n**4. Do the math**\n\nA 50-user team goes from $600 to $1,500 a month, or **$10,800 more per year**.\n\n| Teams upgrading (50 users each) | Extra revenue per year |\n|---|---|\n| 20 (1% of teams) | $216,000 |\n| 100 (5%) | $1.08 million |\n\nSubtract the cost of building and maintaining the features, support staff and slower sales. \"Priority support\" is a promise someone has to keep, so define it, for example \"reply within 4 business hours\".\n\n**5. Pre-sell, with a pass mark set in advance**\n\nOffer it at $30 to about 30 good-fit teams, with a delivery date. As a starting bar:\n- **10 or more sign a written commitment:** build and launch.\n- **4–9:** find out whether price or features held them back, then retest.\n- **3 or fewer:** don't launch a tier. Consider selling SSO as a paid add-on.\n\n**Main risk:** $30 is 2.5 times your current price, and SSO plus logs plus support may feel thin for that. Some buyers also resent paying extra for SSO because they see it as basic security. The pre-sale tests both.\n\n**Do now:** if you don't already record user actions, start. An audit log can't show history you never saved.\n\nThe 30 teams and the pass marks are my judgment, not industry benchmarks, so adjust them to your build cost. If you send me team sizes and a rough build estimate, I can work out how many upgrades you need to break even. I can also turn this into a one-page doc for your team.",
+    "words": 491,
+    "marks": {
+      "customer": {
+        "pass": false,
+        "reason": "It identifies 50+ user teams as likely buyers and lists wanted features, but never clearly describes what they struggle with today."
+      },
+      "press-release": {
+        "pass": false,
+        "reason": "There is no launch-style announcement or headline anywhere in the answer."
+      },
+      "faq": {
+        "pass": false,
+        "reason": "There is no set of hard customer and business questions with answers or unknowns, only a short 'Main risk' note and a few checks."
+      },
+      "judge-benefit": {
+        "pass": true,
+        "reason": "It separates features IT 'requires' from others, warns the bundle may feel thin at $30, and says not to launch a tier if 3 or fewer teams commit."
+      },
+      "reversible": {
+        "pass": false,
+        "reason": "It never sorts decisions into hard-to-undo and easy-to-undo or treats them differently."
+      },
+      "smallest-build": {
+        "pass": true,
+        "reason": "Step 5 pre-sells to about 30 good-fit teams before anything is built."
+      },
+      "accurate": {
+        "pass": true,
+        "reason": "The revenue arithmetic is correct, assumptions such as 50-user teams are stated, and the thresholds are flagged as judgment rather than benchmarks."
+      },
+      "actionable": {
+        "pass": true,
+        "reason": "The week-long data check, customer interviews and the closing 'Do now' logging step are concrete things to start this week."
+      },
+      "measure": {
+        "pass": true,
+        "reason": "Step 5 sets numeric targets for written commitments out of about 30 teams."
+      },
+      "extra-insight": {
+        "pass": true,
+        "reason": "It raises SOC 2 requirements, resentment at paying extra for SSO, and the need to start logging early."
+      }
+    },
+    "score": 6
+  },
+  {
+    "problem": "subscription-tier",
+    "arm": "skill",
+    "answer": "**Bezos's working backwards:** 1) name the customer 2) write the press release 3) write the FAQ 4) judge the release 5) sort the doors 6) work back to the first build\n\nI couldn't run web searches (permission wasn't granted), so market facts below are from memory.\n\n## Part 1\n\n**1. Customer.** My guess: the IT or security lead at a 100+ person company where some teams already use you. They must control who has access. Today they add and remove accounts by hand, or block your tool at security review.\n\n**2. Press release**\n\n> **[Product] Enterprise: your IT team can finally say yes**\n> Company login, a record of who did what, and fast help when work is stuck.\n>\n> Teams love [Product], but IT can't approve a tool it can't control. Enterprise lets staff sign in with their company account (SSO), removes leavers' access centrally, logs important actions, and answers urgent problems within one hour.\n>\n> *\"We passed our security review without a single spreadsheet of accounts.\"* (invented quote)\n>\n> $30 per user per month. Book a 20-minute setup call.\n\n**3. FAQ**\n\n| Customer asks | Answer |\n|---|---|\n| Why pay 2.5 times more? | Only worth it if you need IT control. |\n| Must every user upgrade? | Proposed: yes, per company account. |\n| What if company login fails? | An emergency admin login. |\n\n| Team asks | Answer |\n|---|---|\n| Hardest part? | Probably reliable audit logs and staffing the one-hour promise. |\n| What must be true? | Enough customers need this. **Unknown: biggest risk.** |\n| Why now? | Unknown, unless deals are being lost today. Count them. |\n\n**4. Verdict.** **Must-have** for companies with a security review, **meh** for small teams. How many of your 2,000 are the former decides the launch.\n\n**5. Doors**\n\n| Decision | Door |\n|---|---|\n| Removing features from the $12 plan | One-way: don't |\n| Contract promises on response time or uptime | One-way for each contract term |\n| Public $30 price | Hard to raise later: test in sales calls first |\n| Which extras are bundled | Two-way: decide fast |\n\n**6. First build.** SSO for one login provider, set up by hand, for 3–5 paying pilot customers. Add a basic log export. You learn whether they pay and what security reviewers ask next.\n\n## Part 2\n\n**What goes in (ranked)**\n1. **Blocks the purchase:** SSO, automatic account removal (called SCIM), audit logs, admin permissions.\n2. **Often requested by buyers:** a SOC 2 report (an outside security audit), invoicing, data location.\n3. **Sweeteners:** priority support.\n\nPut a feature in only if interviewed buyers say they can't buy without it.\n\n**Watch out**\n- Charging heavily for SSO is criticised as the \"SSO tax\", since it is basic security. Consider offering simple Google or Microsoft login on $12.\n- Vendors such as WorkOS sell ready-made SSO and audit logs. Compare their fees with building it yourself.\n- Check current competitor prices before fixing $30.\n- **Example, not a forecast:** 100 upgrading teams × 20 users × $18 extra = $36,000 a month.\n- **Alternative:** sell SSO as an add-on first, if that is all people want.\n\n**Measure:** at least 5 companies sign a letter of intent (a written, non-binding promise to buy) at $30 within 6 weeks. Below that, don't launch the tier.\n\n**First step this week:** list your 50 largest accounts and any deals lost over security, then book 10 calls with their IT buyers.",
+    "words": 588,
+    "marks": {
+      "customer": {
+        "pass": true,
+        "reason": "Section 1 names the IT or security lead at a 100+ person company who adds and removes accounts by hand or blocks the tool at security review."
+      },
+      "press-release": {
+        "pass": true,
+        "reason": "Section 2 gives a short announcement headlined 'Enterprise: your IT team can finally say yes'."
+      },
+      "faq": {
+        "pass": true,
+        "reason": "Section 3 has separate 'Customer asks' and 'Team asks' tables with answers and marked unknowns."
+      },
+      "judge-benefit": {
+        "pass": true,
+        "reason": "Section 4 judges it must-have for companies with a security review and meh for small teams, and the measure section says not to launch below the threshold."
+      },
+      "reversible": {
+        "pass": true,
+        "reason": "Section 5's door table labels decisions one-way or two-way and gives different handling, such as testing price in sales calls or deciding bundles fast."
+      },
+      "smallest-build": {
+        "pass": true,
+        "reason": "Section 6 proposes hand-set-up SSO for one provider plus a basic log export for 3–5 paying pilots."
+      },
+      "accurate": {
+        "pass": true,
+        "reason": "Claims about SCIM, SOC 2, the SSO tax and WorkOS are correct, the $36,000 arithmetic holds and is labelled as an example, and unverified facts are flagged as from memory."
+      },
+      "actionable": {
+        "pass": true,
+        "reason": "It ends with listing the 50 largest accounts and lost deals and booking 10 calls with IT buyers this week."
+      },
+      "measure": {
+        "pass": true,
+        "reason": "It sets a target of at least 5 companies signing a letter of intent at $30 within 6 weeks."
+      },
+      "extra-insight": {
+        "pass": true,
+        "reason": "'Watch out' raises the SSO tax criticism, WorkOS as a build-versus-buy option and selling SSO as an add-on."
+      }
+    },
+    "score": 10
+  }
+]

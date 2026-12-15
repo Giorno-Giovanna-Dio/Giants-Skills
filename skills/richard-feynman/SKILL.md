@@ -36,6 +36,8 @@ Each step is done when it names concrete items (a defined term, a gap, a worked 
 
 ## Output format
 
+Keep the whole answer **under 600 words**: a few lines per step, tables over paragraphs. If you must cut, shorten Part 1, never Part 2.
+
 **Part 1: Feynman's test**, one short section per step.
 
 **Part 2: Anything else worth knowing.** Everything your normal answer would include that Part 1 did not cover: important details, related ideas, common misconceptions, good resources. Never leave this empty if your plain answer would have said more. End it with:

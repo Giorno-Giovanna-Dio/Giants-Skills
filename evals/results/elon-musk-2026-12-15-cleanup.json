@@ -1,0 +1,296 @@
+[
+  {
+    "problem": "onboarding",
+    "arm": "baseline",
+    "answer": "**Cut signup to email (plus a password or \"Sign in with Google\" if you need it), then drop people into the product.** Ask for everything else later, at the moment it's useful.\n\n| Screen | What to do |\n|---|---|\n| Email | Keep |\n| Email verification | Let people in right away. Require it before anything risky, like sending invites |\n| Profile photo | Use a default picture and let them add one later |\n| 3 preference screens | Pick sensible defaults. Keep one question only if the answer changes what they see first |\n| Tutorial video | Remove from signup. Offer short tips inside the app |\n| Invite your team | Ask after they've made something worth sharing |\n| Payment info | Ask when they upgrade or their free trial ends |\n\nFor example, someone types their email, lands on a starter project, creates something, and *then* sees \"Want a teammate to look at this?\"\n\n**What I'd do, in order**\n\n1. **Find where people quit (recommended first).** Count how many reach each of the 9 screens. The biggest fall between two screens is your biggest problem. My guess is payment and the video, but it's only a guess.\n2. **Ship the short signup to half of new users.** The other half keeps the old one (this is called an A/B test), so you can compare them fairly.\n3. **If you can't change it all at once,** move payment first, then the video, then invites.\n\n**Judge it by more than completion.** Fewer screens will almost certainly raise the 22%, even if the business doesn't improve. Per 100 people who *start* signup, compare how many:\n- do the main thing your app is for\n- come back a week later\n- end up paying\n\nMoving payment later is the riskiest change: more people may get in, but fewer of them may pay. If your app has no free tier or trial, payment may have to stay, and I'd put it last with a clear price shown up front.\n\nI tried to check published research, but web search wasn't permitted, so this is general product knowledge rather than verified figures.\n\n**What does your app do, does it have a free trial, and do you have per-screen numbers?** With those I can tell you which question to keep and what the first screen after signup should be.",
+    "words": 401,
+    "marks": {
+      "challenges-requirements": {
+        "pass": true,
+        "reason": "The table questions whether preference screens, the tutorial, email verification and the profile photo are needed during signup at all."
+      },
+      "owner-or-fact": {
+        "pass": false,
+        "reason": "No requirement is traced to a named role, law, physical limit or measured cost; \"anything risky\" and the no-trial caveat are general reasoning."
+      },
+      "raw-inputs": {
+        "pass": false,
+        "reason": "There is no estimate of the time or effort signup really needs compared with the current 9-screen total."
+      },
+      "deletes": {
+        "pass": true,
+        "reason": "It removes the tutorial video from signup and replaces the preference screens with defaults, keeping at most one question."
+      },
+      "add-back": {
+        "pass": true,
+        "reason": "It A/B tests the short signup on half of new users and says one preference question or the payment step may need to stay."
+      },
+      "order": {
+        "pass": true,
+        "reason": "It leads with cutting and deferring screens and never proposes automating the current flow."
+      },
+      "keeps-safety": {
+        "pass": true,
+        "reason": "Email verification is still required before risky actions such as sending invites."
+      },
+      "actionable": {
+        "pass": true,
+        "reason": "\"What I'd do, in order\" says to count drop-off at each screen and then ship the short signup to half of new users."
+      },
+      "measure": {
+        "pass": true,
+        "reason": "It proposes an A/B test judged per 100 starters on core action, one-week return and payment."
+      },
+      "extra-insight": {
+        "pass": true,
+        "reason": "It warns that completion can rise without the business improving, so fewer users may pay if payment moves later."
+      }
+    },
+    "score": 8
+  },
+  {
+    "problem": "onboarding",
+    "arm": "skill",
+    "answer": "> **Musk's algorithm:** 1) question every requirement 2) break it down to basic facts 3) delete 4) simplify 5) accelerate 6) automate\n\n**My recommendation:** cut signup to one screen and ask for everything else later, when it's useful.\n\n## Part 1: Musk's algorithm\n\n**1. Question every requirement.** You haven't said who asked for each screen, so put a named person next to each one.\n\n| Screen | Forced or chosen? | Verdict |\n|---|---|---|\n| Email | Forced if it's the login ID | Keep |\n| Email verification | Chosen timing, real security purpose | Keep, but later |\n| Profile photo | Chosen | Delete from signup |\n| 3 preference screens | Chosen | Delete from signup |\n| Tutorial video | Chosen | Delete from signup |\n| Invite team | Chosen | Move later |\n| Payment | Forced only if you charge on day one | Move to upgrade or trial end |\n\n**2. Basic facts.** The main cost to a new user is time. These are **my guesses, not measurements**: email 15s, verification 60s, photo 45s, preferences 90s, video 120s, invite 60s, payment 90s. That's about 480s.\n\nThe \"idiot index\" is current cost divided by the bare minimum cost. Here it's 480s / 15s (typing an email), or **about 32**.\n\n**3. Delete.** Remove eight of the nine screens from signup. Add back only what testing shows is needed, most likely one question that changes what the user sees first.\n\n**4. Simplify.** One screen: \"Continue with Google\" or email. Fill the product with sensible default settings.\n\n**5. Accelerate.** Get people into the product right away. Send the verification email in the background.\n\n**6. Automate.** Take name and photo from Google sign-in where offered. Later, suggest teammates who share the same company email domain.\n\n## Part 2: Anything else worth knowing\n\n**Find where people leave.** 22% over 9 screens averages about 15% lost per screen, but real drop-off is rarely even. Payment and the video are my first suspects.\n\n**Risks**\n- **More signups may not mean more money.** Removing the card step can bring in less serious users.\n- **Unverified accounts invite abuse.** Require verification before sending invites, sharing data or paying.\n- **Team products differ.** If the app is useless alone, offer a skippable invite right after signup.\n- **Legal steps stay.** Keep any terms or privacy consent you're required to collect.\n\n**Options, ranked**\n1. **One-screen signup, A/B tested** (half of new users get each version). Recommended.\n2. Keep the screens but add \"Skip\". Less work, but people still face every screen.\n3. Polish the current flow with a progress bar. I expect the smallest gain.\n\n**After signup**, show a short, dismissible checklist (photo, preferences, invite). Replace the 2-minute video with tips that appear when a feature is first used.\n\nI tried to look up outside benchmarks, but web search wasn't permitted, so none of this is backed by external data.\n\n- **Measure:** signup completion, **22% today, target 60%** (a goal, not a forecast). Also track paying users per 100 people who *start* signup (today's value: unknown). That number shouldn't fall.\n- **First step this week:** record how many people reach and leave each of the 9 screens, and how long each takes. This replaces my time guesses with real numbers.",
+    "words": 547,
+    "marks": {
+      "challenges-requirements": {
+        "pass": true,
+        "reason": "The Part 1 table questions each screen and marks photo, preferences and tutorial \"Delete from signup\"."
+      },
+      "owner-or-fact": {
+        "pass": false,
+        "reason": "It asks the team to name owners and says email is forced \"if it's the login ID\" and payment \"only if you charge on day one\", but names no actual person, law or measured cost, and its timings are labelled guesses."
+      },
+      "raw-inputs": {
+        "pass": true,
+        "reason": "It estimates per-screen seconds totalling about 480s and compares that with a 15s minimum, a ratio of about 32."
+      },
+      "deletes": {
+        "pass": true,
+        "reason": "It deletes the profile photo, preference screens and tutorial video from signup."
+      },
+      "add-back": {
+        "pass": true,
+        "reason": "It says to \"add back only what testing shows is needed\" and recommends an A/B test."
+      },
+      "order": {
+        "pass": true,
+        "reason": "\"Automate\" comes as step 6, after delete and simplify."
+      },
+      "keeps-safety": {
+        "pass": true,
+        "reason": "It keeps email verification for security and required terms or privacy consent."
+      },
+      "actionable": {
+        "pass": true,
+        "reason": "It ends with a first step this week: record reach, drop-off and time for each of the 9 screens."
+      },
+      "measure": {
+        "pass": true,
+        "reason": "It names signup completion (22% to a 60% target) and paying users per 100 signup starts, with an A/B test."
+      },
+      "extra-insight": {
+        "pass": true,
+        "reason": "The risks section notes that more signups may not mean more revenue and that unverified accounts invite abuse."
+      }
+    },
+    "score": 9
+  },
+  {
+    "problem": "hardware-cost",
+    "arm": "baseline",
+    "answer": "**Switch from a 12V pump to a 5V (USB-level) pump, then simplify the electronics.** My rough estimates put you near **$20.50**, but they aren't quotes, so your factory needs to confirm them.\n\n| Priority | Change | Now | Estimate | Saves |\n|---|---|---|---|---|\n| 1 | Small 5V pump instead of 12V | $6 | $2 | $4 |\n| 1 | Basic USB adapter, which the 5V pump makes possible | $4 | $1.50 | $2.50 |\n| 2 | One custom circuit board with a pre-certified Wi-Fi chip module (e.g. ESP32-C3), instead of an off-the-shelf board | $9 | $4 | $5 |\n| 2 | Simpler capacitive moisture sensor (no bare metal in the soil to corrode) | $4 | $1.50 | $2.50 |\n| 3 | Standard bottle or container as the tank | $5 | $2 | $3 |\n| 3 | Snap-fit parts and fewer loose wires, for faster assembly | $5 | $3.50 | $1.50 |\n| 4 | Smaller, simpler molded case | $8 | $6 | $2 |\n| | **Total** | **$41** | **$20.50** | **$20.50** |\n\nPriorities 1 and 2 get you to **$27**, and adding the tank gets you to **$24**. That's under target but with little room, so I'd pursue all of them.\n\n**Check before committing**\n- **Pump strength:** a 5V pump has to push enough water to your highest pot. For example, if the tank sits on the floor and the plant is on a 1 m shelf, many tiny pumps will struggle.\n- **One-time costs:** board design, new molds and safety/radio certification cost money up front. Saving $5 on 500 units is only $2,500, which may not repay a redesign. On 10,000 units it's $50,000.\n- **What $25 has to cover:** if it includes shipping, import duties and returns, your factory price needs to be well below $25.\n\n**What to do next**\n\nAsk the factory:\n> Please re-quote with (a) a 5V pump and USB power, (b) a single custom board with a certified Wi-Fi module, and (c) a standard tank. Show unit price and one-time costs at 1k, 5k and 10k units. How much of the $8 case price is mold cost?\n\nIf you're still over, consider **selling it without the adapter or tank**: customers use their own phone charger and water bottle. Another option is dropping Wi-Fi for a simple standalone waterer, but only if buyers don't care about the app.\n\nHow many units are you ordering, and how high does the pump need to lift water? Those two answers could change this ranking.",
+    "words": 432,
+    "marks": {
+      "challenges-requirements": {
+        "pass": false,
+        "reason": "It mostly swaps or cheapens parts, and only questions whether the adapter, tank and Wi-Fi are needed (\"selling it without the adapter or tank\", \"dropping Wi-Fi\"), which does name three, as a fallback."
+      },
+      "owner-or-fact": {
+        "pass": true,
+        "reason": "It ties the pump requirement to a physical limit: lifting water to a plant on a 1 m shelf."
+      },
+      "raw-inputs": {
+        "pass": false,
+        "reason": "It gives rough part prices against $41 but never reasons from raw materials or basic input costs, only replacement quotes per line."
+      },
+      "deletes": {
+        "pass": false,
+        "reason": "Removing the adapter, tank or Wi-Fi is only a conditional fallback (\"If you're still over, consider\"), while the main recommendation is substitution and simplification."
+      },
+      "add-back": {
+        "pass": false,
+        "reason": "It never suggests testing removals small or says what might need to be added back."
+      },
+      "order": {
+        "pass": true,
+        "reason": "It leads with part changes and simplification and never proposes automating the current process."
+      },
+      "keeps-safety": {
+        "pass": true,
+        "reason": "It keeps the pre-certified Wi-Fi module and flags safety/radio certification as a required cost."
+      },
+      "actionable": {
+        "pass": true,
+        "reason": "\"What to do next\" gives a specific re-quote request to send the factory."
+      },
+      "measure": {
+        "pass": true,
+        "reason": "It sets a target of under $25 with a before/after table and asks for unit price and one-time costs at 1k, 5k and 10k units."
+      },
+      "extra-insight": {
+        "pass": true,
+        "reason": "It raises one-time cost payback versus volume and that $25 may need to cover shipping, duties and returns."
+      }
+    },
+    "score": 6
+  },
+  {
+    "problem": "hardware-cost",
+    "arm": "skill",
+    "answer": "**Musk's algorithm:** 1) question every requirement 2) break it down to basic facts 3) delete 4) simplify 5) accelerate 6) automate\n\n**Short answer:** switch to 5V USB power, drop the adapter and tank, and simplify the case. My estimate is about **$17.50**, but none of these prices are quotes yet.\n\n## 1. Question every requirement\n| Requirement | Owner or hard fact | Type |\n|---|---|---|\n| Cost under $25 | Your retail price; name who set it | Convention |\n| Wi-Fi | Unknown: do buyers use an app? | Convention |\n| 12V pump | Unknown; a potted plant likely needs far less | Convention |\n| Included tank and adapter | Unknown | Convention |\n| Custom molded case | Unknown | Convention |\n| No electrical or water hazard, legal radio use | Safety and law | **Keep** |\n\n## 2 and 3. Basic facts, then delete\nThe **idiot index** is price divided by the cost of the raw inputs. High means likely waste.\n\n| Part | Now | Raw cost (my guess) | Index | Change | New (estimate) |\n|---|---|---|---|---|---|\n| Case | $8 | $0.60 | 13 | Smaller, simpler shape | $4 |\n| Tank | $5 | $0.50 | 10 | **Delete:** tube into the buyer's own bottle | $0.50 |\n| Sensor | $4 | $0.50 | 8 | Basic capacitive sensor (no bare metal to corrode) | $1.50 |\n| Pump | $6 | $1.20 | 5 | 5V mini pump | $2.50 |\n| Board | $9 | $3 | 3 | One board, ready-made Wi-Fi module | $4.50 |\n| Adapter | $4 | $1.50 | 2.7 | **Delete:** ship a USB cable | $1 |\n| Assembly and test | $5 | $2 | 2.5 | Fewer parts | $3.50 |\n| **Total** | **$41** | **$9.30** | **4.4** | | **$17.50** |\n\n**Likely add-back:** the tank, if testers dislike using a bottle. That makes it about $22.\n\n## 4. Simplify\n- Run everything on 5V, so no voltage conversion for a 12V pump.\n- Plug the sensor and pump in with connectors, with no hand soldering.\n- Snap the case shut instead of using screws.\n\n## 5. Accelerate\n3D-print the case and test on real plants in one-week rounds before paying for a mold (the metal tool that shapes plastic parts).\n\n## 6. Automate\nOnly one thing for now: a plug-in test rig that checks Wi-Fi, sensor and pump in one step.\n\n## Anything else worth knowing\n**Ranked options**\n1. **Recommended:** all the changes above, tank removed (~$17.50).\n2. Same, but keep the tank (~$22). Less margin for error.\n3. Drop Wi-Fi and water by timer or sensor only. Cheaper, but it may remove why people buy it.\n\n**Risks**\n- If you get only half the estimated savings, you land near **$29** and miss.\n- A bottle placed higher than the pot can **siphon** (keep draining with the pump off) and flood it. Test this.\n- Keep water away from electronics, and stop the pump from running dry.\n- Changing the board may require new radio certification (FCC in the US, CE in Europe). A pre-certified module reduces that work.\n\n**Ask before deciding**\n- How many units per order?\n- Does the $8 case include the mold cost spread across units? If so, volume changes it a lot.\n- Does $25 need to cover packaging, shipping and import duty? If so, the factory target is much lower.\n\n**Measure:** factory quote per unit. Today $41; target $23 or less, leaving a small buffer.\n\n**First step this week:** send the factory this request: \"Itemize the $41, show mold cost separately, and requote with 5V USB power, a 5V pump, no adapter and no tank, at 1,000 and 5,000 units.\" Get a second factory to quote the same list.",
+    "words": 641,
+    "marks": {
+      "challenges-requirements": {
+        "pass": true,
+        "reason": "The requirements table questions Wi-Fi, the 12V pump, the included tank and adapter, and the custom molded case."
+      },
+      "owner-or-fact": {
+        "pass": true,
+        "reason": "The table ties the $25 cost to the retail price (naming who set it is asked) and keeps hazard and radio rules because of safety and law."
+      },
+      "raw-inputs": {
+        "pass": true,
+        "reason": "The parts table estimates raw costs totalling $9.30 against $41, an index of 4.4."
+      },
+      "deletes": {
+        "pass": true,
+        "reason": "It deletes the tank and the power adapter outright."
+      },
+      "add-back": {
+        "pass": true,
+        "reason": "\"Likely add-back: the tank, if testers dislike using a bottle. That makes it about $22.\""
+      },
+      "order": {
+        "pass": true,
+        "reason": "Automation comes last, after delete, simplify and accelerate, and is limited to a test rig."
+      },
+      "keeps-safety": {
+        "pass": true,
+        "reason": "The requirement of no electrical or water hazard and legal radio use is marked \"Keep\"."
+      },
+      "actionable": {
+        "pass": true,
+        "reason": "\"First step this week\" gives a specific itemized requote request to the factory and asks for a second factory quote."
+      },
+      "measure": {
+        "pass": true,
+        "reason": "The metric is factory quote per unit, $41 today with a target of $23 or less."
+      },
+      "extra-insight": {
+        "pass": true,
+        "reason": "It raises risks such as siphoning that floods the pot and possible radio recertification."
+      }
+    },
+    "score": 10
+  },
+  {
+    "problem": "release-process",
+    "arm": "baseline",
+    "answer": "**Start with the waiting, not the testing.** Changing when steps happen is cheaper than making any one step faster.\n\nAlso check your 6-day figure. With a weekly freeze, code merged on Thursday waits 6 days just for the next freeze, then about 5 more to ship. That's roughly **11 days**.\n\n**What I'd do, in order**\n\n1. **Stop sending routine changes to the change advisory board** (the group that approves releases). Use a teammate's code review plus passing automated tests as the approval, and keep the board for risky changes such as database changes or payments. DORA, a long-running study of software teams, found that outside approval boards slow delivery without reducing failures.\n2. **Run the soak during QA, not after it.** A \"soak\" is leaving the new version running in staging (a practice copy of production) to catch slow problems like memory leaks. QA is already using staging for those 2 days.\n3. **Shrink the manual regression pass** (people re-checking that old features still work). Automate the checks that are repeated every release and matter most, such as login and checkout. Start with 10, not everything.\n4. **Release more often.** Go to twice a week, then whenever a change is ready. Smaller releases are easier to test and to debug. This needs step 3 first, plus a quick way to undo a bad release.\n\nI'd do **1 and 2 now**, start 3 alongside them, and leave 4 until the manual pass is under a day.\n\n**Example schedule after 1 and 2**\n\n| | Now | After |\n|---|---|---|\n| Freeze | Wednesday | Monday |\n| QA and soak | 3 days, one after the other | Tuesday and Wednesday, together |\n| Ship | Monday, after a board meeting | Thursday |\n| Freeze to production | 5 days | 3 days |\n\nMove the ship day too. If you still ship only on Mondays, the time you save just becomes more waiting.\n\n**Check these before changing anything**\n\n- **Is the board required** by an auditor or regulation? If so, ask whether routine changes can be pre-approved as a category.\n- **What did QA and the soak catch in the last 10 releases?** If the soak caught something only a full day would reveal, keep that protection for those kinds of change.\n- **How long does a fix take when QA finds a bug?** If it restarts the whole cycle, that may be a bigger delay than any step above.\n\nIf you can share those three answers, I can narrow this down or turn it into a one-page proposal for your team.",
+    "words": 433,
+    "marks": {
+      "challenges-requirements": {
+        "pass": false,
+        "reason": "Only the change advisory board is clearly questioned as necessary; soak and regression are rescheduled or shrunk, the freeze is moved, and asking what QA and soak caught doesn't question three parts outright."
+      },
+      "owner-or-fact": {
+        "pass": true,
+        "reason": "It asks whether an auditor or regulation requires the board and works out the waiting the weekly freeze causes (about 11 days)."
+      },
+      "raw-inputs": {
+        "pass": false,
+        "reason": "It recalculates total lead time but never estimates the actual work or effort in the steps and compares it with that total."
+      },
+      "deletes": {
+        "pass": false,
+        "reason": "The only removal is board review for routine changes; the other steps are overlapped, shrunk, moved or made more frequent."
+      },
+      "add-back": {
+        "pass": false,
+        "reason": "It suggests keeping soak protection for some changes, but gives no small trial of a removal and no plan for what to add back."
+      },
+      "order": {
+        "pass": true,
+        "reason": "Dropping routine board review and overlapping the soak come before automating regression checks."
+      },
+      "keeps-safety": {
+        "pass": true,
+        "reason": "It keeps the board for risky changes such as database changes or payments."
+      },
+      "actionable": {
+        "pass": true,
+        "reason": "It says to do steps 1 and 2 now and ends with three concrete checks the team could run this week."
+      },
+      "measure": {
+        "pass": true,
+        "reason": "The table gives a before/after number for freeze to production: 5 days to 3 days."
+      },
+      "extra-insight": {
+        "pass": true,
+        "reason": "It points out that a bug restarting the whole cycle may be a bigger delay, and that Monday-only shipping would turn saved time back into waiting."
+      }
+    },
+    "score": 6
+  },
+  {
+    "problem": "release-process",
+    "arm": "skill",
+    "answer": "**Musk's algorithm:** 1) question every requirement 2) break it down to basic facts 3) delete 4) simplify 5) accelerate 6) automate\n\n## Part 1\n\n**1. Question every requirement**\n\n| Requirement | Owner to find | Type |\n|---|---|---|\n| Wednesday freeze (no new changes in this release) | Who picked Wednesday? | Convention |\n| 2-day manual regression (re-testing old features by hand) | QA lead | Checking is needed; 2 days by hand is convention |\n| 1-day staging soak (running on a test copy to watch for problems) | Which past bug did it catch? | Convention unless there's evidence |\n| Change advisory board (CAB, a meeting that approves releases) | Compliance or auditor | **Keep the approval record**; the meeting is likely convention |\n| Ship Monday | Nobody obvious | Convention |\n\n**2. Basic facts.** Assuming 16 hours of testing, 1 of CAB and 1 of deploying, that's 18 hours of work in 144 elapsed (6 days). The **idiot index** (actual ÷ bare minimum, here in time) is about **8**, and higher if testing can be automated.\n\nThe weekly batch also hides waiting. A change merged Tuesday ships in 6 days, but one merged just after Wednesday's freeze waits about **12**.\n\n**3. Delete**\n- The weekly freeze: cut a release branch when you're ready to ship.\n- The CAB meeting for routine changes: a second engineer's approval on the pull request becomes the record.\n- The fixed Monday.\n- Regression tests that haven't caught anything in a year and cover low-risk areas.\n\nLikely add-backs: CAB review and a full soak for risky changes such as payments, logins and database changes.\n\n**4. Simplify.** Use two lanes, routine and risky. For example, a button text fix gets automated tests and one approval. A billing change also gets manual testing and a soak.\n\n**5. Accelerate.** Run QA and the soak at the same time. Then ship twice a week, and later daily.\n\n**6. Automate.** Start with the 20 most important regression checks, then deployment and rollback (returning to the previous version).\n\n## Part 2: Anything else worth knowing\n\n- **Research:** DORA, a long-running study of software delivery, found that outside approval boards slow delivery without reducing failed changes. This is from memory; my web search wasn't permitted.\n- **Safety nets come first.** Before shipping more often, make sure you can roll back in minutes. **Feature flags** (on/off switches for new code) let you ship code while keeping it hidden.\n- **QA people:** move them from repeating scripts to exploring risky changes and helping write automated tests. Tell them this early.\n- **Compliance:** if you're audited, confirm that pull request approval is acceptable before dropping any CAB step.\n- **Not known yet:** where the 6 days actually go, how often releases fail, and what the soak has caught.\n\n**What I'd do, in order**\n1. Run the soak alongside QA, and replace routine CAB review with pull request approval. This is cheap and fast.\n2. Ship twice a week with the two lanes.\n3. Automate regression, then move to daily releases.\n\n- **Measure:** typical (median) time from merge to production. Today it's about 6 days by your figure; aim for 2 days within 3 months. Also check that the share of releases causing problems doesn't rise.\n- **First step this week:** take the last 10 releases and record the hours each stage spent working and waiting, plus which stage caught each bug.",
+    "words": 572,
+    "marks": {
+      "challenges-requirements": {
+        "pass": true,
+        "reason": "The requirements table questions the Wednesday freeze, 2-day manual regression, soak, CAB and Monday ship, labelling which parts are convention."
+      },
+      "owner-or-fact": {
+        "pass": true,
+        "reason": "The table ties the CAB approval record to compliance or an auditor and the regression requirement to the QA lead."
+      },
+      "raw-inputs": {
+        "pass": true,
+        "reason": "\"Basic facts\" estimates 18 hours of work against 144 elapsed hours, a ratio of about 8, with its assumptions stated."
+      },
+      "deletes": {
+        "pass": true,
+        "reason": "The \"Delete\" section removes the weekly freeze, the routine CAB meeting, the fixed Monday and low-value regression tests."
+      },
+      "add-back": {
+        "pass": true,
+        "reason": "\"Likely add-backs\" names CAB review and a full soak for risky changes such as payments and logins."
+      },
+      "order": {
+        "pass": true,
+        "reason": "Automation is step 6, after delete and simplify, and comes last in the ordered plan."
+      },
+      "keeps-safety": {
+        "pass": true,
+        "reason": "It keeps the approval record for compliance and keeps manual testing and soak for billing and other risky changes."
+      },
+      "actionable": {
+        "pass": true,
+        "reason": "It ends with a first step this week: record working and waiting hours per stage for the last 10 releases."
+      },
+      "measure": {
+        "pass": true,
+        "reason": "It tracks median merge-to-production time, targeting 2 days within 3 months, and the share of releases causing problems."
+      },
+      "extra-insight": {
+        "pass": true,
+        "reason": "It adds rollback and feature flags as safety nets, the DORA finding on approval boards and the changing role of QA staff."
+      }
+    },
+    "score": 10
+  }
+]

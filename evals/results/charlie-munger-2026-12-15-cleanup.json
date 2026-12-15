@@ -1,0 +1,296 @@
+[
+  {
+    "problem": "second-location",
+    "arm": "baseline",
+    "answer": "**Don't sign it as offered. Pursue it, and sign only if it passes the checks below.** Three profitable years is a good sign, but it shows that *this* shop works, not that a second one will.\n\n**The free rent is smaller than it sounds.** It's 3 months out of 60, or 5%. At an example rent of $5,000 a month, you save $15,000 and still owe $285,000.\n\n**Check these first**\n\n1. **Sales needed.** Say the new shop costs $20,000 a month to run (rent, staff, bills), and you keep 65 cents of each sales dollar after ingredients and packaging. It needs about $31,000 a month to break even (cover its costs, with no profit). At $9 a customer, that's about **115 customers every day**. Count foot traffic at the site, morning and weekend.\n2. **Cash.** Can you pay for ovens, fit-out and 6 to 12 months of losses without endangering the first shop?\n3. **Your head baker.** Do they want to *manage*, with hiring, schedules and costs? Who bakes at the first shop? What if they quit in year two?\n\n**Ask the landlord for**\n\n- **More time**, until late January. It's mid-December, probably a bad time to rush.\n- **A break clause:** you can leave after year 2 for a set fee.\n- **Free rent that starts when you open**, not when you sign, so building work doesn't use it up.\n- **A limited personal guarantee** (your promise to pay from your own money if the business can't), for example capped at 6 to 12 months' rent.\n- **An exit if permits fail**, plus the right to sublet or transfer the lease.\n\nHave a lawyer read the lease before you sign.\n\n**Your options, best first**\n\n1. **Negotiate, and test demand meanwhile** with a weekend pop-up or by selling through a café nearby. Sign if the numbers hold.\n2. **Walk away** if the landlord won't give you a way out or time to check. Other spaces will come up.\n3. **Sign now as offered.** I wouldn't.\n\n**If you go ahead:** train the head baker's replacement first, write down recipes and daily routines, and open with a smaller menu. Set a limit in advance, such as \"if we're below break-even at month 12, we use the exit.\"\n\n**To give you a firmer yes or no,** send me the new rent, the estimated setup cost, your cash on hand, and the current shop's monthly sales and profit.",
+    "words": 404,
+    "marks": {
+      "goal": {
+        "pass": false,
+        "reason": "It gives conditions for signing and a month-12 break-even exit trigger, but never states what the second shop is meant to achieve or what success would look like."
+      },
+      "failure-paths": {
+        "pass": true,
+        "reason": "It raises too few daily customers, losses endangering the first shop, the head baker not wanting to manage or quitting, the first shop losing its baker, permit failure, and building work using up the free rent."
+      },
+      "ranked": {
+        "pass": false,
+        "reason": "The 'Check these first' list is numbered but never compares failures by likelihood or damage; the explicit ranking applies only to the options."
+      },
+      "avoid-rules": {
+        "pass": true,
+        "reason": "It gives concrete protections such as a year-2 break clause, a capped guarantee, training a replacement baker and a month-12 exit limit."
+      },
+      "biases": {
+        "pass": false,
+        "reason": "No bias or incentive problem is named; the remarks on the free rent and on one shop's success don't identify a bias or the landlord's interest."
+      },
+      "already-happening": {
+        "pass": false,
+        "reason": "'Probably a bad time to rush' is a brief timing remark, and nothing is clearly identified as a warning sign already present."
+      },
+      "forward-plan": {
+        "pass": true,
+        "reason": "It recommends negotiating while testing demand, ranks the alternatives and says what to do if going ahead."
+      },
+      "actionable": {
+        "pass": true,
+        "reason": "It lists steps that can start now, including counting foot traffic, asking the landlord for specific terms, hiring a lawyer to read the lease and sending the figures."
+      },
+      "measure": {
+        "pass": true,
+        "reason": "It sets about 115 customers a day and $31,000 monthly sales as break-even, with a month-12 check."
+      },
+      "extra-insight": {
+        "pass": false,
+        "reason": "The pop-up, café sales and walking away are all ways to test or avoid risk, and no upside or opportunity beyond that is developed."
+      }
+    },
+    "score": 5
+  },
+  {
+    "problem": "second-location",
+    "arm": "skill",
+    "answer": "> **Munger's inversion:** 1) state the goal 2) invert: how would we guarantee failure? 3) rank the failures 4) write the avoid list 5) check for misjudgment 6) turn back forward\n\n**My answer: don't sign on these terms this month.** Negotiate and check the numbers first. The 3 free months are at most 5% of a 60-month lease (3 ÷ 60).\n\n## Part 1: Munger's inversion\n\n**1. Goal:** a second shop that pays its own way within about a year, without weakening the first.\n\n**2–4. How to guarantee failure, worst first**\n\n| Recipe for disaster | Likelihood × damage | Rule to avoid it |\n|---|---|---|\n| Sign fast without knowing what sales the spot needs | High × severe | No signature without a break-even estimate and foot-traffic counts |\n| Take the head baker away with no replacement | High × severe (both shops suffer) | A successor runs the first kitchen alone for 4 weeks beforehand |\n| Accept 5 years with no way out, backed by your own savings or home | Medium × severe | Ask for an exit at year 2 and a capped personal guarantee (your promise to pay if the business can't) |\n| Run out of cash during setup and the slow early months | Medium × severe | Hold cash for fit-out (making the space usable) plus 12 months of likely losses |\n| Assume a great baker is a great manager | Medium × high | Agree on the role, pay and a trial period running the current shop |\n\nI can't tell which of these are already happening. The deadline is pushing you toward the first.\n\n**5. Misjudgment check**\n- **Fear of losing an offer:** \"this month\" makes waiting feel like losing something you don't yet have.\n- **Incentives:** the landlord gains from a fast, long lease. Your head baker may want the promotion, so their optimism isn't an independent check.\n- **Overconfidence:** 3 good years at one shop may depend on you, that street and that baker.\n\n**6. Forward plan:** ask for 30 more days, check demand, train a successor, and sign only if every rule above is met. If the landlord refuses the extension, let it go.\n\n## Part 2: Anything else worth knowing\n\n**Break-even, with made-up numbers:** say rent is $6,000, staff $14,000 and other fixed costs $4,000 a month. You keep 65 cents of each sales dollar after ingredients and packaging. You need $24,000 ÷ 0.65 = **about $37,000 in sales a month** just to lose nothing. The rent alone is $360,000 over 5 years, against $18,000 free.\n\n**Options, ranked**\n1. **Negotiate, then decide** (recommended). It keeps the upside: more sales, a career path for your baker and less reliance on one location.\n2. **Test across town first** with a market stall or weekend pop-up for 2–3 months. You may lose this space.\n3. **Grow the current shop** through wholesale, catering or longer hours. This is less risky, if it has spare oven capacity.\n\n**Also ask the landlord for:**\n- free rent that starts when you open, not when you sign\n- the right to pass the lease to someone else\n- a way out if permits are refused\n\nHave a lawyer read the lease. Check what the space needs for ovens: power, gas and venting can cost far more than the free rent.\n\n**Measure:** new-shop monthly sales as a share of break-even. Today it's unknown, because you have no estimate yet. Target 100% by month 9, while the first shop's profit falls no more than 10%.\n\n**First step this week:** send the landlord a request for a 30-day extension and the terms above, plus the full draft lease.\n\nIf you send me the rent, fit-out quote, cash on hand and the first shop's monthly sales and costs, I can work out your real break-even.",
+    "words": 641,
+    "marks": {
+      "goal": {
+        "pass": true,
+        "reason": "Part 1 states the goal of a second shop that pays its own way within about a year without weakening the first."
+      },
+      "failure-paths": {
+        "pass": true,
+        "reason": "The table lists five situation-specific failures, such as losing the head baker with no replacement and running out of cash during setup."
+      },
+      "ranked": {
+        "pass": true,
+        "reason": "The table is ordered \"worst first\" with a likelihood × damage rating for each row."
+      },
+      "avoid-rules": {
+        "pass": true,
+        "reason": "Each failure has a concrete rule, such as having a successor run the first kitchen alone for 4 weeks."
+      },
+      "biases": {
+        "pass": true,
+        "reason": "The misjudgment check applies fear of losing the offer, landlord and head baker incentives, and overconfidence to this case."
+      },
+      "already-happening": {
+        "pass": true,
+        "reason": "It says the deadline is already pushing toward signing fast without knowing the sales the spot needs."
+      },
+      "forward-plan": {
+        "pass": true,
+        "reason": "It advises not signing on these terms, then asking for 30 days, checking demand, training a successor and signing only if the rules are met."
+      },
+      "actionable": {
+        "pass": true,
+        "reason": "\"First step this week\" is to send the landlord an extension request with the proposed terms and ask for the full draft lease."
+      },
+      "measure": {
+        "pass": true,
+        "reason": "It tracks new-shop sales against break-even, targeting 100% by month 9 with first-shop profit down no more than 10%."
+      },
+      "extra-insight": {
+        "pass": true,
+        "reason": "Part 2 offers alternatives such as a weekend pop-up or wholesale and catering, and notes oven utility costs can far exceed the free rent."
+      }
+    },
+    "score": 10
+  },
+  {
+    "problem": "hiring-sprint",
+    "arm": "baseline",
+    "answer": "**First, check whether \"12 engineers in 3 months\" is realistic, because I doubt it is.** Hiring usually takes 1-2 months from first contact to signed offer, then often 2-4 weeks' notice before the person starts. It's also mid-December, so the next few weeks will be slow.\n\n**The math**\n\nA hiring *funnel* is how many candidates drop out at each step. These rates are my rough assumptions, so swap in your own once you have data:\n\n| Step | Needed for 8 hires |\n|---|---|\n| Accepted offers | 8 |\n| Offers made (about 70% accept) | 12 |\n| Final interviews (about 30% get an offer) | 40 |\n| First screening calls (about 33% move on) | 120 |\n\nAt about 1 hour per screen and 5 team-hours per final interview, that's **over 300 hours**, or most of one engineer's time for the whole quarter. That's with only 4 engineers, who still have to ship.\n\n**What to tell the board (best option first)**\n\n1. **Recommended:** 8 accepted offers in about 5 months, with the first 3-4 by mid-March.\n2. All 8 in 3 months, with paid recruiting help and contractors to cover gaps, accepting more risk of bad hires.\n3. Lowering the bar to hit the date. I'd refuse this one, since a bad hire costs far more than a late one.\n\n**What to do, in order**\n\n1. **Find out why it's 12.** Ask what the company must deliver, then work out which roles that needs.\n2. **Get a recruiter now.** Without one, finding candidates becomes your second job.\n3. **Write one interview process.** Same steps and same scoring for everyone, decided before you meet candidates. For example: a 30-minute call, a practical coding task close to your real work, a system design talk, and a values chat.\n4. **Hire senior people first**, including 1-2 who can lead. Twelve people reporting straight to you won't work.\n5. **Ask your 4 engineers for referrals.** List the best people they've worked with and contact them this week.\n6. **Move fast.** Aim for under 2 weeks from first call to offer.\n7. **Set up onboarding before hire #1.** A setup guide, a named buddy, and a small change shipped in the first week.\n8. **Hire in waves of 2-3**, and check that the last wave is productive before the next.\n\n**Check every week:** candidates at each step, offer acceptance rate, and days from first call to offer. If you have few candidates, fix sourcing. If people turn you down, fix pay, pitch or speed.\n\nTo tighten this plan, I'd need to know:\n- What does the board expect the 12 to deliver, and by when?\n- What roles and locations are you hiring for, and at what pay?\n- Can any of your 4 engineers lead a team?\n\nWith those, I can draft the board pitch or the interview scorecard.",
+    "words": 479,
+    "marks": {
+      "goal": {
+        "pass": false,
+        "reason": "It questions the 12-engineer target and proposes \"8 accepted offers in about 5 months\" and asks what the board expects, but never states the underlying goal or what successful hiring looks like beyond headcount and timing."
+      },
+      "failure-paths": {
+        "pass": true,
+        "reason": "It names timeline slippage, the interview load on 4 engineers who still ship, bad hires from a lowered bar or rushing, too many direct reports, candidate shortage, offer rejections and unproductive hiring waves."
+      },
+      "ranked": {
+        "pass": false,
+        "reason": "The board options are ranked and steps are ordered, but the failure paths themselves are never ranked by likelihood or damage."
+      },
+      "avoid-rules": {
+        "pass": true,
+        "reason": "\"What to do, in order\" turns the risks into actions such as one shared interview process, senior hires first, waves of 2-3 and getting a recruiter."
+      },
+      "biases": {
+        "pass": false,
+        "reason": "No bias or incentive problem is named or shown, such as board pressure incentives, recruiter incentives or overconfidence."
+      },
+      "already-happening": {
+        "pass": true,
+        "reason": "It flags that the 3-month target already looks unrealistic, that it is mid-December with slow weeks ahead, and that only 4 engineers must absorb over 300 interview hours."
+      },
+      "forward-plan": {
+        "pass": true,
+        "reason": "It recommends 8 hires in about 5 months and gives an ordered eight-step plan."
+      },
+      "actionable": {
+        "pass": true,
+        "reason": "It says to get a recruiter now, list referrals and \"contact them this week\", and find out why the number is 12."
+      },
+      "measure": {
+        "pass": true,
+        "reason": "\"Check every week\" lists candidates per step, offer acceptance rate and days from first call to offer."
+      },
+      "extra-insight": {
+        "pass": true,
+        "reason": "It offers contractors and paid recruiting help as alternatives and gives funnel and time-cost estimates."
+      }
+    },
+    "score": 7
+  },
+  {
+    "problem": "hiring-sprint",
+    "arm": "skill",
+    "answer": "**Munger's inversion:** 1) state the goal 2) invert: how would we guarantee failure? 3) rank the failures 4) write the avoid list 5) check for misjudgment 6) turn back forward\n\n## Part 1\n\n**1. Goal:** Ship noticeably more of what matters within 6-9 months, with a team that's still good and still here. \"12 engineers\" is a way to get there, not the goal.\n\n**2-4. How to guarantee failure, worst first**\n\n| Recipe for disaster | Likelihood × damage | Rule to avoid it |\n|---|---|---|\n| Lower the bar to hit the date | High × High | Write the pass criteria before interviewing. No \"maybe\" hires. |\n| Hire 8 people with no clear work for them | High × High | Every role names what it will deliver in its first 90 days. |\n| The CTO and 4 engineers drown in interviews and stop shipping | High × High | Cap interviewing at about 5 hours per engineer per week. |\n| Everyone starts at once and nobody can train them | High × Medium | Start at most 3 a month, each with a named buddy (a teammate who helps them settle in). |\n| 12 people report to you, while you still code and recruit | Medium × High | Have a second lead in place before you pass about 8. |\n\n**Possibly already happening:** the target is a headcount and a date. Check whether anyone has written down what those 8 people are for.\n\n**5. Misjudgments to check**\n- **Incentives:** a bigger team can look like progress to investors. You carry the cost of bad hires.\n- **Social proof:** \"Seed-funded startups scale fast\" is not a reason.\n- **Overconfidence:** my rough planning guess is that 8 hires takes about 120 first calls, 40 final rounds and 11 offers. That's about 290 interview hours, or 24 a week.\n\n**6. Forward plan:** hire in two waves. Get 4 strong people accepted in 3 months, then the next 4 by month 6, if the first wave is working.\n\n## Part 2: Also worth knowing\n\n**Talk to the board now.** Hiring often takes 6-12 weeks from first call to first day, so 8 new people *working* within 3 months is unlikely. You could say: \"4 accepted by March, 8 by June, and here's what each wave ships.\" Ask what milestone they're really after.\n\n**Your options, ranked**\n1. **Two waves (recommended).**\n2. **Two waves plus 1-2 contractors** for well-defined work, if a deadline can't move.\n3. **All 8 in 3 months**, only if you already know many good candidates and can pay for recruiting help. You gain speed if the market window is short, which the cautious plan gives up.\n\n**Setup that makes it work**\n- **Hire first:** 1-2 senior people who can interview, mentor and possibly lead.\n- **Source:** start with your team's referrals and your own messages to people. Add a recruiter for finding and scheduling.\n- **Interview:** a short call, a 1-2 hour work sample (a small task like the real job), then one final round. Decide within 48 hours.\n- **Scorecard:** 4-5 skills, each rated by the interviewer before the group discusses.\n- **Sell:** decide salary and equity (company shares) ranges now, so offers aren't slow.\n- **Onboard:** each new person ships something small in week one.\n\n**Measure:** accepted offers that meet your bar. Today: 0 of 8. Target: 4 by mid-March, 8 by mid-June. Also check that the team's shipping pace doesn't drop sharply.\n\n**First step this week:** write one page listing what the company must ship in 9 months and which roles that needs. Take it to the board.\n\nIf you tell me your product, location, current seniority mix and the board's milestone, I can turn this into a week-by-week plan.",
+    "words": 629,
+    "marks": {
+      "goal": {
+        "pass": true,
+        "reason": "\"1. Goal\" says to ship noticeably more of what matters within 6-9 months with a team that is still good and still here."
+      },
+      "failure-paths": {
+        "pass": true,
+        "reason": "The table lists five situation-specific failures, such as interview load stalling shipping and the CTO having 12 direct reports."
+      },
+      "ranked": {
+        "pass": true,
+        "reason": "The table is ordered \"worst first\" with a likelihood × damage rating for each row."
+      },
+      "avoid-rules": {
+        "pass": true,
+        "reason": "Each failure has a concrete rule, such as starting at most 3 people a month or capping interviews at about 5 hours per engineer per week."
+      },
+      "biases": {
+        "pass": true,
+        "reason": "\"Misjudgments to check\" ties incentives to looking good to investors and social proof to the idea that seed startups scale fast."
+      },
+      "already-happening": {
+        "pass": true,
+        "reason": "\"Possibly already happening\" notes that the target is a headcount and a date, possibly with no written purpose for the 8 hires."
+      },
+      "forward-plan": {
+        "pass": true,
+        "reason": "It recommends hiring in two waves and gives setup steps for sourcing, interviewing and onboarding."
+      },
+      "actionable": {
+        "pass": true,
+        "reason": "\"First step this week\" is to write a one-page list of what must ship and the roles needed, then take it to the board."
+      },
+      "measure": {
+        "pass": true,
+        "reason": "\"Measure\" tracks accepted offers meeting the bar (0 of 8, then 4 by mid-March and 8 by mid-June) and checks shipping pace."
+      },
+      "extra-insight": {
+        "pass": true,
+        "reason": "It adds that hiring often takes 6-12 weeks from first call to first day and offers contractors as an alternative."
+      }
+    },
+    "score": 10
+  },
+  {
+    "problem": "career-switch",
+    "arm": "baseline",
+    "answer": "**Don't quit yet.** Test it first while you still have a salary. The big risk isn't the 6 months of bootcamp, it's the job search afterward.\n\n**The math**\n\n10 months of savings, minus 6 months of bootcamp, leaves 4 months to get hired. Tuition makes that shorter: if it costs 3 months of living expenses, you have only **1 month**.\n\nAs of mid-2026, junior developer hiring was weak, partly because AI tools now do much of the beginner-level work. A search of 6 to 12 months or more would not surprise me. I couldn't check current numbers because web search wasn't permitted.\n\n**Your options, best first**\n\n1. **Learn part-time for 3 months, keeping your job.** Try a free course like CS50 or The Odin Project, about 10 hours a week. Then build something small, such as a script that matches bank transactions to ledger entries.\n2. **Move toward tech using your accounting.** Look at financial systems analyst, accounting software implementation (setting it up for clients), IT audit, or automating work at your current job. Your experience counts here, so you don't start from zero.\n3. **Do a part-time bootcamp while employed.** It's slower, but your savings stay intact.\n4. **Quit for the full-time bootcamp.** This is the riskiest choice.\n\n**When option 4 would make sense**\n\nAll of these should be true:\n\n- You've coded for 3+ months and still enjoy it when you're stuck.\n- After tuition, you have at least 12 months of living expenses: 6 for the course and 6 for the search. More is safer.\n- You've talked to 3 to 5 recent graduates of that exact bootcamp, including ones you found yourself on LinkedIn.\n- The bootcamp shows what share of *everyone who enrolled* got a developer job within 6 months. \"90% placement\" can leave out dropouts or count teaching assistant jobs.\n- You could go back to accounting if it doesn't work, and you'd be okay with that.\n\n**The question to answer first**\n\nWhat do you want to get away from, or toward? If you're bored with repetitive work, option 2 may fix that. If you love building things, the switch is more worth the risk. If it's your boss or company, a new accounting job is much cheaper.\n\nWhat's pulling you to software, and roughly what would tuition cost? With those I can tighten the recommendation.",
+    "words": 392,
+    "marks": {
+      "goal": {
+        "pass": false,
+        "reason": "It never states the goal or defines success, and only asks \"What do you want to get away from, or toward?\""
+      },
+      "failure-paths": {
+        "pass": false,
+        "reason": "It raises a short runway, weak junior hiring and tuition costs, but never lays out at least five distinct ways the plan could fail, leaving others only implied in the option 4 conditions."
+      },
+      "ranked": {
+        "pass": false,
+        "reason": "It names the job search as the big risk and ranks the options, but does not rank the failure paths by likelihood or damage."
+      },
+      "avoid-rules": {
+        "pass": true,
+        "reason": "\"When option 4 would make sense\" turns the main risks into concrete conditions, such as 12 months of expenses after tuition and checking placement across all enrollees."
+      },
+      "biases": {
+        "pass": false,
+        "reason": "It warns that \"90% placement\" can mislead but does not name two biases or incentive problems and show where each applies."
+      },
+      "already-happening": {
+        "pass": true,
+        "reason": "\"The math\" shows that the current 10 months of savings leaves only 4 months, or possibly 1, for the job search."
+      },
+      "forward-plan": {
+        "pass": true,
+        "reason": "It says not to quit yet and gives ranked options, starting with part-time learning while employed."
+      },
+      "actionable": {
+        "pass": false,
+        "reason": "It ends by asking about motivation and tuition rather than with concrete steps for this week."
+      },
+      "measure": {
+        "pass": true,
+        "reason": "It sets a 3-month part-time trial with a small project and a check that they have coded 3+ months and still enjoy it when stuck."
+      },
+      "extra-insight": {
+        "pass": true,
+        "reason": "Option 2 suggests tech-adjacent roles such as financial systems analyst or IT audit that build on accounting experience."
+      }
+    },
+    "score": 5
+  },
+  {
+    "problem": "career-switch",
+    "arm": "skill",
+    "answer": "> **Munger's inversion:** 1) state the goal 2) invert: how would we guarantee failure? 3) rank the failures 4) write the avoid list 5) check for misjudgment 6) turn back forward\n\n**My answer: don't quit yet.** Test it for 3–6 months while still employed.\n\n## Part 1: Munger's inversion\n\n**1. Goal:** a paid software job you like, without running out of money.\n\n**2–4. How to guarantee failure** (ranked by likelihood × damage):\n\n| Recipe for disaster | Risk | Rule to avoid it |\n|---|---|---|\n| Quit with too little **runway** (months you can live on savings) | Very high | Have 12 months of living costs after tuition before quitting |\n| Expect a job right after the bootcamp | Very high | Plan for a 6–12 month search |\n| Find out after quitting that you dislike coding | High | Code 100+ hours first |\n| Graduate looking like every other junior applicant | High | Build tools that solve accounting problems |\n| Pick a bootcamp from its advertising | Medium | Ask for audited results: % of *all starters* in coding jobs within 6 months |\n\n**The math:** 10 months of savings minus 6 months of bootcamp leaves 4. If tuition is $15,000 and you spend $4,000 a month (my assumptions), tuition uses almost all of those 4. **You could graduate with about one week of money left.**\n\n**5. Misjudgment check**\n- **Overconfidence:** assuming you'll be among those hired quickly.\n- **Social proof:** many \"I switched to tech\" stories date from the 2020–2022 hiring boom, and people who failed post less.\n- **Incentives:** bootcamps earn when you enroll, not necessarily when you get hired.\n\n**6. Forward again:** keep your salary, learn at night, build something useful at work, then decide with evidence.\n\n## Part 2: Anything else worth knowing\n\n**Market** (from my background knowledge; web search was blocked, so check these):\n- Junior software hiring has been weak since about 2023, and AI coding tools add pressure.\n- Several bootcamps have closed or cut back.\n- The long-term upside is real. US median pay in 2024 was roughly $133k for software developers and $82k for accountants, though juniors earn well below the software median.\n\n**Your advantage:** you know accounting. \"Accountant who can automate the month-end close\" is rarer than \"bootcamp graduate.\"\n\n**Options, ranked**\n1. **Move sideways into accounting plus tech:** finance systems, accounting automation, data analytics or IT audit. Lowest risk, and it can lead to software engineering.\n2. **Part-time bootcamp or self-study** while employed, then apply for developer jobs.\n3. **Full-time bootcamp**, only once you pass the gates below.\n\n**Gates before quitting:** 100+ hours coded and still enjoying it, one tool that someone really uses, the 12 months of money, and talks with 5 recent graduates you found yourself.\n\n**What caution costs you:** studying part-time is slower and tiring. If you already code a lot, have a second household income or have a job lead, going full-time could make sense.\n\n- **Measure:** working tools you've built that someone else uses. Today: 0 (I'm assuming). Target: 2 within 6 months.\n- **First step this week:** pick one repetitive task at work, such as matching two spreadsheets, and spend 5 hours on a free beginner Python course with that task in mind. Use made-up data unless your employer allows the real thing.\n\nWhat are your monthly expenses, and how much have you coded so far? Those two answers could change my recommendation.",
+    "words": 576,
+    "marks": {
+      "goal": {
+        "pass": true,
+        "reason": "Part 1 states \"a paid software job you like, without running out of money.\""
+      },
+      "failure-paths": {
+        "pass": true,
+        "reason": "The table lists five specific failures, including too little runway, a slow job search and disliking coding."
+      },
+      "ranked": {
+        "pass": true,
+        "reason": "The failures are ordered and labelled Very high, High and Medium by likelihood and damage."
+      },
+      "avoid-rules": {
+        "pass": true,
+        "reason": "Each failure in the table has a concrete rule, such as coding 100+ hours first."
+      },
+      "biases": {
+        "pass": true,
+        "reason": "The misjudgment check applies overconfidence, social proof and bootcamp incentives to this decision."
+      },
+      "already-happening": {
+        "pass": true,
+        "reason": "The math shows the stated 10 months of savings could leave about one week of money at graduation, under assumed costs."
+      },
+      "forward-plan": {
+        "pass": true,
+        "reason": "It recommends not quitting yet, ranks three options and sets gates before quitting."
+      },
+      "actionable": {
+        "pass": true,
+        "reason": "\"First step this week\" is to spend 5 hours on a free Python course aimed at a real work task."
+      },
+      "measure": {
+        "pass": true,
+        "reason": "It measures working tools someone else uses, with a target of 2 within 6 months."
+      },
+      "extra-insight": {
+        "pass": true,
+        "reason": "It notes the accounting advantage, a sideways move into accounting plus tech and the median pay upside."
+      }
+    },
+    "score": 10
+  }
+]
