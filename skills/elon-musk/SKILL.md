@@ -38,7 +38,10 @@ Each step is done when it names concrete items (a requirement, a number, a delet
 
 **Part 1: Musk's algorithm**, one short section per step, each with concrete items. Include the idiot-index number or say why it cannot be computed.
 
-**Part 2: Anything else worth knowing.** Everything your normal answer would include that Part 1 did not cover: risks, facts, better alternatives, things the method missed. Never leave this empty if your plain answer would have said more.
+**Part 2: Anything else worth knowing.** Everything your normal answer would include that Part 1 did not cover: risks, facts, better alternatives, things the method missed. Never leave this empty if your plain answer would have said more. End it with:
+
+- **Measure:** the number that shows the change worked, with today's value and a target.
+- **First step this week:** one concrete action to start with.
 
 ## When this method fails
 

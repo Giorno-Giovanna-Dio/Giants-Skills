@@ -1,0 +1,110 @@
+[
+  {
+    "problem": "onboarding",
+    "arm": "baseline",
+    "answer": "**Find out where people quit, but don't wait for that to cut the obvious extras.** A \"funnel\" is a count of how many people reach each screen. For example, if 100 start, 90 pass email and 40 pass payment info, the payment screen is your big leak.\n\nMy aim would be to get people to the product's first useful moment as fast as possible. In ranked order:\n\n| Rank | Screen | Change |\n|---|---|---|\n| 1 | Payment info | Ask when the trial ends or when they use a paid feature |\n| 2 | Tutorial video (2 min) | Remove it from signup; offer it as optional help inside the app |\n| 3 | Invite your team | Ask after they've done something worth sharing |\n| 4 | Profile photo | Move to settings and show a default picture |\n| 5 | 3 preference screens | Use sensible defaults; keep at most one question, only if it changes what they see next |\n| 6 | Email verification | Let them in right away; require verification before risky actions, such as sending invites |\n\nThat takes signup from **9 screens to 1 or 2**: email (plus password or \"Sign in with Google\"), and maybe one question.\n\n**I recommend doing 1–4 first.** They're likely cheap to build and remove the biggest asks. But if your funnel shows a different leak, start there.\n\n**Check these before shipping**\n- **Payment:** asking for a card early can filter for serious buyers. You might get more signups but not more paying customers, so compare **paid customers per 100 starters**, not just completion.\n- **Other measures:** also track how many reach that first useful moment and how many return a week later.\n- **Testing:** if you have enough traffic, run an A/B test (half see the old flow, half the new).\n\nI can't tell you how far above 22% this will get you. This is from general product knowledge; my web search wasn't permitted, so I haven't checked it against published data.\n\n**What would sharpen this:** the drop-off count for each screen, and whether your product is free, a free trial or paid from day one. If it's paid from day one, payment stays in signup and I'd focus on making that screen more reassuring (clear price, refund terms).",
+    "marks": {
+      "challenges-requirements": true,
+      "owner-or-fact": false,
+      "raw-inputs": false,
+      "deletes": true,
+      "add-back": true,
+      "order": false,
+      "keeps-safety": false,
+      "actionable": false,
+      "measure": true,
+      "extra-insight": true
+    },
+    "score": 5
+  },
+  {
+    "problem": "onboarding",
+    "arm": "skill",
+    "answer": "**Musk's algorithm:** 1) question every requirement 2) break it down to basic facts 3) delete 4) simplify 5) accelerate 6) automate\n\n**Short answer:** ask only for an email, then let people into the product. Ask for everything else later, at the moment it's needed. I tried to check published research on this, but web search wasn't permitted, so this rests on general knowledge and your numbers.\n\n## Part 1: Musk's algorithm\n\n### 1. Question every requirement\n\"Physics\" means forced by law or a hard fact. \"Convention\" means someone simply decided it. I don't know who asked for each screen, so put a real person's name next to each.\n\n| Screen | Type | Verdict |\n|---|---|---|\n| Email | Hard fact: you need a way to identify the account | Keep |\n| Email verification | Security need, but the timing is a choice | Keep, do later |\n| Profile photo | Convention | Delete from signup |\n| 3 preference screens | Convention, unless the product can't work without an answer | Delete |\n| 2-minute video | Convention | Delete from signup |\n| Invite your team | Convention | Move into the product |\n| Payment info | Business choice | Move to upgrade or trial end |\n\n### 2. Break it down to basic facts\nCreating an account takes about 15 seconds of typing an email. My **guess** for your 9 screens is about 7 minutes, including 2 for the video.\n\nThe **idiot index** (current cost divided by the bare minimum cost) is then about 400 ÷ 15, or **roughly 27**. Time your real flow to replace my guess.\n\nYour 22% also means that, *on average*, each screen keeps about 85% of the people who reach it (0.85 multiplied by itself 9 times is about 0.22). The real losses are probably uneven.\n\n### 3. Delete\nThe new signup is **email → product**. That removes 8 of the 9 screens from the front.\n\nAdd back at most one: a single preference question, and only if the answer changes what the person sees first.\n\n### 4. Simplify\n- Offer \"Continue with Google\" (or Microsoft, for work tools). The provider usually confirms the email, so there is no separate verification step.\n- Fill in default preferences that people can change in settings.\n- Show a generated initial instead of requiring a photo.\n\n### 5. Accelerate\nGet people to their first useful result fast. For example, in a project app, open a ready-made sample project instead of showing a video about projects.\n\n### 6. Automate\nOnly now:\n- Guess the company name from the email domain.\n- Send the verification email in the background.\n- Prompt \"invite your team\" after someone creates something worth sharing.\n\n## Part 2: Anything else worth knowing\n\n**Ranked options**\n1. **Recommended:** email or Google sign-in, then the product.\n2. Email, one preference question, then the product.\n3. Keep all screens but add \"Skip\" buttons. This is the cheapest, but people still see a long flow.\n\n**Before you change anything**\n- Log how many people reach and leave each screen. This is called a **funnel**. It shows where the 78% actually go.\n- Check mobile and desktop separately, and look for bugs such as verification emails landing in spam.\n\n**The main risk: completion can go up while revenue doesn't.** Asking for payment early filters out people who aren't serious. Judge the change by **paying or active users per 100 people who start signup**, say after 30 days, not by the completion rate.\n\n**How to test it:** run an **A/B test** (half of new people get the old flow, half the new one). To reliably detect a rise in completion from 22% to 30%, you need about 470 people in each half. Detecting changes in payment will likely need more.\n\n**Don't delete these protections**\n- Require a verified email before someone can send invites, access a company's data or change billing. Otherwise people can sign up with someone else's address or use your invites for spam.\n- Keep terms and privacy consent, and clear billing terms if a trial turns into a charge.\n\n**Invited teammates** should get an even shorter flow: they shouldn't be asked to pay or to invite the team again.\n\nIf you tell me what the app does, whether it has a free plan, and where people drop off now, I can narrow this to one specific flow.",
+    "marks": {
+      "challenges-requirements": true,
+      "owner-or-fact": true,
+      "raw-inputs": true,
+      "deletes": true,
+      "add-back": true,
+      "order": true,
+      "keeps-safety": true,
+      "actionable": false,
+      "measure": true,
+      "extra-insight": true
+    },
+    "score": 9
+  },
+  {
+    "problem": "hardware-cost",
+    "arm": "baseline",
+    "answer": "**Change the design first, then negotiate.** You need to cut at least $16. My estimate is that the changes below cut about $21. These prices are my rough assumptions, not quotes, and web search wasn't permitted, so I couldn't check them.\n\n| Rank | Change | Now | Target | Saves |\n|---|---|---|---|---|\n| 1 | Run everything on 5V USB: swap the 12V pump for a small 5V one | $6 | $2.50 | $3.50 |\n| 1 | Ship a USB cable only; customers use their own phone charger | $4 | $1 | $3 |\n| 2 | Replace the Wi-Fi board with your own circuit board using a pre-certified Wi-Fi module (a small, already radio-tested chip package, such as an ESP32-C3) | $9 | $5 | $4 |\n| 2 | Use a simpler moisture sensor (capacitive, so no bare metal in the soil to corrode) | $4 | $1.50 | $2.50 |\n| 3 | Drop the tank; include a cap and tube that fit a bottle the customer already has | $5 | $1 | $4 |\n| 4 | Make the enclosure a smaller, two-piece shell | $8 | $5 | $3 |\n| 4 | Use plug-in connectors and fewer parts to speed assembly | $5 | $4 | $1 |\n| | **Total** | **$41** | **$20** | **$21** |\n\n**I recommend doing all of these.** If the tank has to stay, you land at about $24, which leaves almost no room for surprises.\n\n**Check before committing**\n- **One-time costs:** a new circuit board needs design work and testing, and a new enclosure needs new tooling (the metal mold). At 1,000 units, saving $3 on the enclosure only pays back $3,000.\n- **Pump strength:** test that the 5V pump can lift water to your highest pot.\n- **What $25 covers:** if it includes shipping, packaging and import duties, $20 at the factory may still be too high.\n- **Product appeal:** without a tank, it may look less finished. Test that with a few buyers.\n\n**Next step:** ask the factory to quote two versions, with and without the tank, at your real order sizes. Ask them to list tooling separately.\n\nWhat order volume are you planning, and does the $8 enclosure price include the mold? Those two answers could change the ranking, especially for the enclosure.",
+    "marks": {
+      "challenges-requirements": false,
+      "owner-or-fact": true,
+      "raw-inputs": true,
+      "deletes": true,
+      "add-back": true,
+      "order": false,
+      "keeps-safety": false,
+      "actionable": true,
+      "measure": true,
+      "extra-insight": true
+    },
+    "score": 7
+  },
+  {
+    "problem": "hardware-cost",
+    "arm": "skill",
+    "answer": "**Musk's algorithm:** 1) question every requirement 2) break it down to basic facts 3) delete 4) simplify 5) accelerate 6) automate\n\n**My recommendation:** redesign around one 5V board powered by USB, and replace the custom case with a ready-made one. My estimate is **about $18, down from $41**. These prices are from my general knowledge, not supplier quotes.\n\n# Part 1: Musk's algorithm\n\n## 1. Question every requirement\nAn \"owner\" is the person or hard fact behind a requirement. You haven't named anyone, so put a name next to each \"convention\" (something someone simply decided).\n\n| Requirement | Owner | Type |\n|---|---|---|\n| Cost under $25 | Your retail price: who set it? | Convention |\n| Wi-Fi | Who says buyers need it? | Convention |\n| Soil sensor | It's what makes the kit \"smart\" | Convention, keep |\n| 12V pump | Unknown; a plant pot needs very little pumping | Convention |\n| Built-in tank | Unknown | Convention |\n| Custom molded case | Unknown | Convention |\n| Own power adapter | Unknown; most homes have USB chargers | Convention |\n| Testing, electrical safety, radio approval | Law, and water near electricity | **Keep** |\n\n## 2. Break it down to basic facts\nThe **idiot index** is current cost divided by the cost of the raw ingredients.\n\nMy rough ingredient estimate is $7: chips and circuit board $3, sensor $0.50, pump $1.50, plastic $0.50, adapter parts $1.50. That gives $41 ÷ $7 ≈ **6**.\n\nThe worst part is the case plus tank: $13 for well under $1 of plastic. Some of that may be the mold (the metal tool that shapes the plastic), with its one-time price spread across your units. Ask the factory.\n\n## 3. Delete\n- **Custom case:** use a standard off-the-shelf box with holes drilled or cut.\n- **Power adapter:** ship only a USB cable.\n- **12V:** run everything on 5V, the USB voltage.\n- **Separate wiring and driver boards, if the quote has any:** put it all on one board.\n- **Tank (optional):** the customer uses their own bottle or jar.\n\n**Add back:** tubing, and a \"tank is empty\" warning. Software can do this with no new part: if the soil doesn't get wetter after pumping, send an alert.\n\n## 4. Simplify\n\n| Part | Now | Proposed |\n|---|---|---|\n| Board | $9 | $4: ESP32-C3 module (a cheap Wi-Fi chip, already radio-approved) |\n| Sensor | $4 | $1.50: capacitive type, which doesn't corrode like bare-metal probes |\n| Pump | $6 | $2.50: 5V mini pump |\n| Tank | $5 | $3: standard container |\n| Case | $8 | $2.50: off-the-shelf |\n| Power | $4 | $0.80: USB cable |\n| Assembly and test | $5 | $3: fewer parts and wires |\n| Tubing | not listed | $0.50 |\n| **Total** | **$41** | **$17.80** |\n\nYour options, best first:\n1. **The table above ($17.80).** It's still a complete kit, with room for surprises.\n2. **No tank ($14.80).** Cheapest, but feels less finished.\n3. **Same design, just negotiate (about $28).** This is my guess at 20–35% off each part, and it still misses $25.\n\n## 5. Accelerate\n- Build one working prototype from a ready-made ESP32 board this week or next.\n- Ask 2–3 factories for itemized quotes on the new parts list at your real order size.\n\n## 6. Automate\nNothing yet. Once the design is frozen, consider an automatic test station that loads the software and checks the pump and sensor.\n\n# Part 2: Also worth knowing\n- **Check what $25 has to cover.** Your quote shows no packaging, shipping, import tax or returns. If $25 must include them, $17.80 is much less comfortable.\n- **Siphoning can flood a pot.** If the water sits higher than the tube's outlet, it can keep flowing with the pump off. Test this first.\n- **Weak USB chargers** may make the board restart when the pump kicks in. Test with a few cheap ones.\n- **Approvals still apply.** A pre-approved module reduces radio testing but may not remove it. Get a test lab's quote early.\n- **Don't write the software from scratch** without looking at ESPHome, a free open-source system for ESP32 devices. Check its license terms before shipping it.\n- **Test whether buyers care** about the built-in tank or an included adapter before removing them.\n\n**Questions that could change this:** How many units are you ordering? Has the mold already been paid for? Do your buyers need phone control, or would automatic watering be enough?",
+    "marks": {
+      "challenges-requirements": true,
+      "owner-or-fact": true,
+      "raw-inputs": true,
+      "deletes": true,
+      "add-back": true,
+      "order": true,
+      "keeps-safety": true,
+      "actionable": true,
+      "measure": false,
+      "extra-insight": true
+    },
+    "score": 9
+  },
+  {
+    "problem": "release-process",
+    "arm": "baseline",
+    "answer": "**The biggest delay is probably the weekly batch, not any single step.** A batch is all the changes that ship together. A change merged just before Wednesday's freeze ships in about 5 days, but one merged just after waits about 12. If your \"6 days\" doesn't count that wait, the real average is worse.\n\n## What I'd do, in order\n\n**1. Run steps side by side (start next week)**\n- Run the QA regression pass (re-testing that old features still work) *on staging*, so the soak (letting it run to see if anything breaks) happens at the same time. This could save about a day.\n- Pre-approve low-risk changes so they skip the change advisory board (the group that signs off releases). For example, a text fix with an easy undo ships without a meeting, while a database change still gets reviewed.\n\n**2. Automate the regression pass (over 1–3 months)**\n- Start with the 20 or so flows that matter most or break most, such as login and checkout. Run them on every merge.\n- QA then spends their time exploring new features instead of repeating the same checklist.\n\n**3. Release more often (once step 2 is trusted)**\n- Go from weekly to twice a week, then daily.\n- Use feature flags (on/off switches in the code), so unfinished work can be merged but stay hidden.\n- Make rollback (returning to the previous version) a one-click action.\n\nI recommend all three, in that order. Releasing daily while testing is still manual would just overload QA.\n\n## Before you change anything\nLook at your last 5–10 releases and note:\n- **What did QA catch?** This tells you what to automate first.\n- **What did the soak catch?** If nothing, shorten it.\n- **Did the board ever reject or change a release?** If not, that's your case for pre-approval. DORA, a long-running study of software delivery, found that outside approval boards slow teams down without reducing failures.\n- **How often did a release break production?** Keep tracking this, to show that going faster isn't making things worse.\n\nOne thing could limit this: if audit or regulatory rules require the board's sign-off, keep the approval but do it in writing, within hours, instead of waiting for a meeting.\n\nDo you have any such rules, and how much automated testing do you have today? Those two answers change the plan the most. I can then turn it into a one-page proposal for your team.",
+    "marks": {
+      "challenges-requirements": true,
+      "owner-or-fact": true,
+      "raw-inputs": false,
+      "deletes": false,
+      "add-back": false,
+      "order": false,
+      "keeps-safety": true,
+      "actionable": true,
+      "measure": true,
+      "extra-insight": true
+    },
+    "score": 6
+  },
+  {
+    "problem": "release-process",
+    "arm": "skill",
+    "answer": "**Musk's algorithm:** 1) question every requirement 2) break it down to basic facts 3) delete 4) simplify 5) accelerate 6) automate\n\n## Part 1: Musk's algorithm\n\n**1. Question every requirement**\n\nA \"regression pass\" is re-testing old features to check nothing broke. A \"soak\" is letting the release run on a test copy of production (staging) to see if problems appear. The change advisory board (CAB) is a meeting that approves releases.\n\n| Requirement | Owner (find a real name) | Type |\n|---|---|---|\n| Wednesday code freeze | Unknown | Convention |\n| 2-day manual regression | QA lead | Catching breakage is a real need; doing it by hand for 2 days is convention |\n| 1-day soak | Unknown | Convention, unless some bug only shows after hours (memory leak, nightly job) |\n| CAB meeting | Unknown; ask compliance | Convention. **Keep** a recorded approval if an audit or law requires it |\n| Ship on Monday | Unknown | Convention |\n\n**2. Basic facts**\n\nA change needs to be built, tested, approved and deployed. I don't have your timings, so assume about 2 hours of that is real machine and human work per release. Against 6 days (144 hours), the **idiot index** (actual time ÷ necessary time) is about **70**. It's a guess until you measure, but most of the time is probably waiting.\n\nYour 6 days may also be too low. If you freeze late Wednesday and ship Monday, a Wednesday merge takes 5 days, but a Thursday merge takes about 12. With merges spread evenly, the average is about **8.5 days**.\n\n**3. Delete**\n- The weekly freeze: release from the main branch whenever it passes checks.\n- The CAB meeting for routine changes: a second person's approval on the pull request becomes the record.\n- The full manual regression: test only what changed, plus a short list of critical flows.\n- The fixed Monday ship day.\n\n**Add back (the 10%):** extra review and a soak for risky changes, such as database changes, login or payments.\n\n**4. Simplify**\n\nUse two lanes. For example, a button label fix gets automated tests, one approval, and ships the same day. A payment change also gets a QA check and a soak.\n\n**5. Accelerate**\n- Release smaller batches, daily. A broken release with 3 changes is much easier to debug than one with 60.\n- Use **feature flags** (an on/off switch for new code) and **canary releases** (send it to about 5% of users first).\n- Make rollback (returning to the previous version) a one-step action.\n\n**6. Automate**\n\nAutomate the critical flows QA repeats most, then deployment and rollback. Don't automate the whole manual script, since much of it may not be worth keeping.\n\n## Part 2: What else to know\n\n**Ranked plan**\n1. **This week:** for the last 10 releases, record merge-to-production time, time spent waiting at each step, bugs each step caught, and releases that failed.\n2. **Next 2 weeks:** replace the CAB meeting with written approval for routine changes, and ship as soon as checks pass.\n3. **Next 1–2 months:** build rollback and automate the top 10–20 flows.\n4. **After that:** shrink the manual pass, drop the freeze and move to daily releases.\n\nI recommend doing all four in that order. Don't drop the freeze or manual testing before rollback and automated tests work.\n\n- **Evidence on CABs:** the research in the book *Accelerate* (Forsgren, Humble, Kim) found that outside approval boards slowed delivery without lowering failure rates.\n- **QA people:** tell them early that their work shifts to exploratory testing (hunting for unexpected bugs) and writing automated checks. If it sounds like job cuts, the change will stall.\n- **How to know it works:** track delivery time, the share of releases that cause problems, and time to recover. If failures rise, slow down and fix the gap.\n\n**What would change this advice:** whether you're regulated, whether you can roll back today (mobile apps often can't), and how much is already tested automatically. Which of these applies to you?",
+    "marks": {
+      "challenges-requirements": true,
+      "owner-or-fact": true,
+      "raw-inputs": true,
+      "deletes": true,
+      "add-back": true,
+      "order": true,
+      "keeps-safety": true,
+      "actionable": true,
+      "measure": true,
+      "extra-insight": true
+    },
+    "score": 10
+  }
+]
